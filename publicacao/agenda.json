@@ -2152,7 +2152,7 @@
    "descricao": "Beach tennis no calor: 5 cuidados",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/1-ter-15-calor-verao-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "imagens": [
     "slide-01.jpg",
@@ -2169,7 +2169,7 @@
    "descricao": "Story: Beach tennis no calor: 5 cuidados",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/1-ter-15-calor-verao-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2179,7 +2179,7 @@
    "descricao": "Devolução: 3 alvos",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/1b-ter-15-devolucao-3-alvos-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg"
@@ -2191,7 +2191,7 @@
    "descricao": "Story: Devolução: 3 alvos",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/1b-ter-15-devolucao-3-alvos-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2201,7 +2201,7 @@
    "descricao": "Retrospectiva 2026: os Grand Slams",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/2-qua-16-retrospectiva-slams-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "imagens": [
     "slide-01.jpg",
@@ -2218,7 +2218,7 @@
    "descricao": "Story: Retrospectiva 2026: os Grand Slams",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/2-qua-16-retrospectiva-slams-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2228,7 +2228,7 @@
    "descricao": "Saque + 1",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/2b-qua-16-saque-mais-1-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg"
@@ -2240,7 +2240,7 @@
    "descricao": "Story: Saque + 1",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/2b-qua-16-saque-mais-1-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2250,7 +2250,7 @@
    "descricao": "Ataque e defesa: a posição da dupla",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/3-qui-17-posicao-dupla-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "imagens": [
     "slide-01.jpg",
@@ -2267,7 +2267,7 @@
    "descricao": "Story: Ataque e defesa: a posição da dupla",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/3-qui-17-posicao-dupla-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2277,7 +2277,7 @@
    "descricao": "Contra-pé: a bola nas costas",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/3b-qui-17-contra-pe-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg"
@@ -2289,7 +2289,7 @@
    "descricao": "Story: Contra-pé: a bola nas costas",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/3b-qui-17-contra-pe-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2299,7 +2299,7 @@
    "descricao": "Inside-out: o forehand invertido",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/4-sex-18-inside-out-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "imagens": [
     "slide-01.jpg",
@@ -2316,7 +2316,7 @@
    "descricao": "Story: Inside-out: o forehand invertido",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/4-sex-18-inside-out-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2326,7 +2326,7 @@
    "descricao": "Contra o paredão",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/4b-sex-18-paredao-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg"
@@ -2338,7 +2338,7 @@
    "descricao": "Story: Contra o paredão",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/4b-sex-18-paredao-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2348,7 +2348,7 @@
    "descricao": "Natal: presentes para quem joga beach tennis",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/5-sab-19-presentes-natal-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "imagens": [
     "slide-01.jpg",
@@ -2365,7 +2365,7 @@
    "descricao": "Story: Natal: presentes para quem joga beach tennis",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/5-sab-19-presentes-natal-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2375,7 +2375,7 @@
    "descricao": "Smash: 3 alvos",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/5b-sab-19-smash-3-alvos-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg"
@@ -2387,7 +2387,7 @@
    "descricao": "Story: Smash: 3 alvos",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/5b-sab-19-smash-3-alvos-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2397,7 +2397,7 @@
    "descricao": "Natal: presentes para tenista",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/6-dom-20-presentes-natal-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "imagens": [
     "slide-01.jpg",
@@ -2414,7 +2414,7 @@
    "descricao": "Story: Natal: presentes para tenista",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/6-dom-20-presentes-natal-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2424,7 +2424,7 @@
    "descricao": "Devolução contra saque forte",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/6b-dom-20-devolucao-saque-forte-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg"
@@ -2436,7 +2436,7 @@
    "descricao": "Story: Devolução contra saque forte",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/6b-dom-20-devolucao-saque-forte-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2446,7 +2446,7 @@
    "descricao": "Verão: praia ou arena, o que muda",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/7-seg-21-praia-x-arena-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "imagens": [
     "slide-01.jpg",
@@ -2463,7 +2463,7 @@
    "descricao": "Story: Verão: praia ou arena, o que muda",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/7-seg-21-praia-x-arena-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2473,7 +2473,7 @@
    "descricao": "Lob por cima: quem cobre?",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/7b-seg-21-lob-quem-cobre-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg"
@@ -2485,7 +2485,7 @@
    "descricao": "Story: Lob por cima: quem cobre?",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-7/7b-seg-21-lob-quem-cobre-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2495,7 +2495,7 @@
    "descricao": "Férias: plano de treino de 2 semanas",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/1-ter-22-ferias-treino-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "imagens": [
     "slide-01.jpg",
@@ -2512,7 +2512,7 @@
    "descricao": "Story: Férias: plano de treino de 2 semanas",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/1-ter-22-ferias-treino-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2522,7 +2522,7 @@
    "descricao": "Duplas: o jogador da rede",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/1b-ter-22-duplas-rede-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg"
@@ -2534,7 +2534,7 @@
    "descricao": "Story: Duplas: o jogador da rede",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/1b-ter-22-duplas-rede-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2544,7 +2544,7 @@
    "descricao": "5 erros de quem joga só no fim de semana",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/2-qua-23-fim-de-semana-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "imagens": [
     "slide-01.jpg",
@@ -2561,7 +2561,7 @@
    "descricao": "Story: 5 erros de quem joga só no fim de semana",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/2-qua-23-fim-de-semana-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2571,7 +2571,7 @@
    "descricao": "Jogada ensaiada",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/2b-qua-23-jogada-ensaiada-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg"
@@ -2583,7 +2583,7 @@
    "descricao": "Story: Jogada ensaiada",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/2b-qua-23-jogada-ensaiada-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2593,7 +2593,7 @@
    "descricao": "Natal: 5 lições que o tênis ensina",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/3-qui-24-licoes-natal-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "imagens": [
     "slide-01.jpg",
@@ -2609,7 +2609,7 @@
    "descricao": "Story: Natal: 5 lições que o tênis ensina",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/3-qui-24-licoes-natal-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2619,7 +2619,7 @@
    "descricao": "Feliz Natal",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/3b-qui-24-feliz-natal-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg"
@@ -2631,7 +2631,7 @@
    "descricao": "Story: Feliz Natal",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/3b-qui-24-feliz-natal-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2641,7 +2641,7 @@
    "descricao": "Beach tennis em família",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/4-sex-25-familia-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "imagens": [
     "slide-01.jpg",
@@ -2658,7 +2658,7 @@
    "descricao": "Story: Beach tennis em família",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/4-sex-25-familia-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2668,7 +2668,7 @@
    "descricao": "Bate-bola em família",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/4b-sex-25-bate-bola-familia-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg"
@@ -2680,7 +2680,7 @@
    "descricao": "Story: Bate-bola em família",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/4b-sex-25-bate-bola-familia-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2690,7 +2690,7 @@
    "descricao": "Retrospectiva 2026: as finais do ano",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/5-sab-26-retrospectiva-finais-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "imagens": [
     "slide-01.jpg",
@@ -2707,7 +2707,7 @@
    "descricao": "Story: Retrospectiva 2026: as finais do ano",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/5-sab-26-retrospectiva-finais-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2717,7 +2717,7 @@
    "descricao": "Ângulo curto cruzado",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/5b-sab-26-angulo-curto-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg"
@@ -2729,7 +2729,7 @@
    "descricao": "Story: Ângulo curto cruzado",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/5b-sab-26-angulo-curto-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2739,7 +2739,7 @@
    "descricao": "As 6 dicas de beach tennis do ano",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/6-dom-27-dicas-do-ano-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "imagens": [
     "slide-01.jpg",
@@ -2756,7 +2756,7 @@
    "descricao": "Story: As 6 dicas de beach tennis do ano",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/6-dom-27-dicas-do-ano-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2766,7 +2766,7 @@
    "descricao": "Defesa: baixa e firme",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/6b-dom-27-defesa-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg"
@@ -2778,7 +2778,7 @@
    "descricao": "Story: Defesa: baixa e firme",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/6b-dom-27-defesa-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2788,7 +2788,7 @@
    "descricao": "Metas 2027 para o seu tênis",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/7-seg-28-metas-2027-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "imagens": [
     "slide-01.jpg",
@@ -2805,7 +2805,7 @@
    "descricao": "Story: Metas 2027 para o seu tênis",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/7-seg-28-metas-2027-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2815,7 +2815,7 @@
    "descricao": "Devolva e suba",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/7b-seg-28-devolve-e-sobe-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg"
@@ -2827,7 +2827,7 @@
    "descricao": "Story: Devolva e suba",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-8/7b-seg-28-devolve-e-sobe-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2837,7 +2837,7 @@
    "descricao": "Metas 2027 para o seu beach tennis",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-9/1-ter-29-metas-2027-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "imagens": [
     "slide-01.jpg",
@@ -2854,7 +2854,7 @@
    "descricao": "Story: Metas 2027 para o seu beach tennis",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-9/1-ter-29-metas-2027-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2864,7 +2864,7 @@
    "descricao": "Smash ou lob?",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-9/1b-ter-29-smash-ou-lob-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg"
@@ -2876,7 +2876,7 @@
    "descricao": "Story: Smash ou lob?",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-9/1b-ter-29-smash-ou-lob-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2886,7 +2886,7 @@
    "descricao": "2026 em números",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-9/2-qua-30-2026-em-numeros-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "imagens": [
     "slide-01.jpg",
@@ -2903,7 +2903,7 @@
    "descricao": "Story: 2026 em números",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-9/2-qua-30-2026-em-numeros-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2913,7 +2913,7 @@
    "descricao": "Retrospectiva 2026",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-9/2b-qua-30-retrospectiva-2026-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg"
@@ -2925,7 +2925,7 @@
    "descricao": "Story: Retrospectiva 2026",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-9/2b-qua-30-retrospectiva-2026-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2935,7 +2935,7 @@
    "descricao": "5 resoluções para 2027",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-9/3-qui-31-resolucoes-2027-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "imagens": [
     "slide-01.jpg",
@@ -2952,7 +2952,7 @@
    "descricao": "Story: 5 resoluções para 2027",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-9/3-qui-31-resolucoes-2027-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -2962,7 +2962,7 @@
    "descricao": "Contagem para 2027",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-9/3b-qui-31-contagem-2027-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg"
@@ -2974,7 +2974,7 @@
    "descricao": "Story: Contagem para 2027",
    "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
    "pasta": "semana-9/3b-qui-31-contagem-2027-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   }
  ]
