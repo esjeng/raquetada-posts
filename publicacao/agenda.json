@@ -2144,6 +2144,838 @@
    "pasta": "semana-6/7b-ter-01-5-dicas-mes-bt",
    "aprovado": true,
    "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-15-1-ter-15-calor-verao-bt",
+   "quando": "2026-12-15T12:00:00-03:00",
+   "tipo": "carrossel",
+   "descricao": "Beach tennis no calor: 5 cuidados",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/1-ter-15-calor-verao-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-15-1-ter-15-calor-verao-bt-story",
+   "quando": "2026-12-15T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Beach tennis no calor: 5 cuidados",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/1-ter-15-calor-verao-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-15-1b-ter-15-devolucao-3-alvos-bt",
+   "quando": "2026-12-15T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Devolução: 3 alvos",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/1b-ter-15-devolucao-3-alvos-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2026-12-15-1b-ter-15-devolucao-3-alvos-bt-story",
+   "quando": "2026-12-15T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Devolução: 3 alvos",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/1b-ter-15-devolucao-3-alvos-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-16-2-qua-16-retrospectiva-slams-tenis",
+   "quando": "2026-12-16T12:00:00-03:00",
+   "tipo": "carrossel",
+   "descricao": "Retrospectiva 2026: os Grand Slams",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/2-qua-16-retrospectiva-slams-tenis",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-16-2-qua-16-retrospectiva-slams-tenis-story",
+   "quando": "2026-12-16T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Retrospectiva 2026: os Grand Slams",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/2-qua-16-retrospectiva-slams-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-16-2b-qua-16-saque-mais-1-tenis",
+   "quando": "2026-12-16T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Saque + 1",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/2b-qua-16-saque-mais-1-tenis",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2026-12-16-2b-qua-16-saque-mais-1-tenis-story",
+   "quando": "2026-12-16T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Saque + 1",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/2b-qua-16-saque-mais-1-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-17-3-qui-17-posicao-dupla-bt",
+   "quando": "2026-12-17T12:00:00-03:00",
+   "tipo": "carrossel",
+   "descricao": "Ataque e defesa: a posição da dupla",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/3-qui-17-posicao-dupla-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-17-3-qui-17-posicao-dupla-bt-story",
+   "quando": "2026-12-17T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Ataque e defesa: a posição da dupla",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/3-qui-17-posicao-dupla-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-17-3b-qui-17-contra-pe-bt",
+   "quando": "2026-12-17T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Contra-pé: a bola nas costas",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/3b-qui-17-contra-pe-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2026-12-17-3b-qui-17-contra-pe-bt-story",
+   "quando": "2026-12-17T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Contra-pé: a bola nas costas",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/3b-qui-17-contra-pe-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-18-4-sex-18-inside-out-tenis",
+   "quando": "2026-12-18T12:00:00-03:00",
+   "tipo": "carrossel",
+   "descricao": "Inside-out: o forehand invertido",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/4-sex-18-inside-out-tenis",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-18-4-sex-18-inside-out-tenis-story",
+   "quando": "2026-12-18T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Inside-out: o forehand invertido",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/4-sex-18-inside-out-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-18-4b-sex-18-paredao-tenis",
+   "quando": "2026-12-18T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Contra o paredão",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/4b-sex-18-paredao-tenis",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2026-12-18-4b-sex-18-paredao-tenis-story",
+   "quando": "2026-12-18T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Contra o paredão",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/4b-sex-18-paredao-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-19-5-sab-19-presentes-natal-bt",
+   "quando": "2026-12-19T12:00:00-03:00",
+   "tipo": "carrossel",
+   "descricao": "Natal: presentes para quem joga beach tennis",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/5-sab-19-presentes-natal-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-19-5-sab-19-presentes-natal-bt-story",
+   "quando": "2026-12-19T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Natal: presentes para quem joga beach tennis",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/5-sab-19-presentes-natal-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-19-5b-sab-19-smash-3-alvos-bt",
+   "quando": "2026-12-19T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Smash: 3 alvos",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/5b-sab-19-smash-3-alvos-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2026-12-19-5b-sab-19-smash-3-alvos-bt-story",
+   "quando": "2026-12-19T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Smash: 3 alvos",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/5b-sab-19-smash-3-alvos-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-20-6-dom-20-presentes-natal-tenis",
+   "quando": "2026-12-20T12:00:00-03:00",
+   "tipo": "carrossel",
+   "descricao": "Natal: presentes para tenista",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/6-dom-20-presentes-natal-tenis",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-20-6-dom-20-presentes-natal-tenis-story",
+   "quando": "2026-12-20T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Natal: presentes para tenista",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/6-dom-20-presentes-natal-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-20-6b-dom-20-devolucao-saque-forte-tenis",
+   "quando": "2026-12-20T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Devolução contra saque forte",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/6b-dom-20-devolucao-saque-forte-tenis",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2026-12-20-6b-dom-20-devolucao-saque-forte-tenis-story",
+   "quando": "2026-12-20T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Devolução contra saque forte",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/6b-dom-20-devolucao-saque-forte-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-21-7-seg-21-praia-x-arena-bt",
+   "quando": "2026-12-21T12:00:00-03:00",
+   "tipo": "carrossel",
+   "descricao": "Verão: praia ou arena, o que muda",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/7-seg-21-praia-x-arena-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-21-7-seg-21-praia-x-arena-bt-story",
+   "quando": "2026-12-21T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Verão: praia ou arena, o que muda",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/7-seg-21-praia-x-arena-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-21-7b-seg-21-lob-quem-cobre-bt",
+   "quando": "2026-12-21T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Lob por cima: quem cobre?",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/7b-seg-21-lob-quem-cobre-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2026-12-21-7b-seg-21-lob-quem-cobre-bt-story",
+   "quando": "2026-12-21T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Lob por cima: quem cobre?",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-7/7b-seg-21-lob-quem-cobre-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-22-1-ter-22-ferias-treino-tenis",
+   "quando": "2026-12-22T12:00:00-03:00",
+   "tipo": "carrossel",
+   "descricao": "Férias: plano de treino de 2 semanas",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/1-ter-22-ferias-treino-tenis",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-22-1-ter-22-ferias-treino-tenis-story",
+   "quando": "2026-12-22T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Férias: plano de treino de 2 semanas",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/1-ter-22-ferias-treino-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-22-1b-ter-22-duplas-rede-tenis",
+   "quando": "2026-12-22T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Duplas: o jogador da rede",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/1b-ter-22-duplas-rede-tenis",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2026-12-22-1b-ter-22-duplas-rede-tenis-story",
+   "quando": "2026-12-22T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Duplas: o jogador da rede",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/1b-ter-22-duplas-rede-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-23-2-qua-23-fim-de-semana-bt",
+   "quando": "2026-12-23T12:00:00-03:00",
+   "tipo": "carrossel",
+   "descricao": "5 erros de quem joga só no fim de semana",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/2-qua-23-fim-de-semana-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-23-2-qua-23-fim-de-semana-bt-story",
+   "quando": "2026-12-23T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: 5 erros de quem joga só no fim de semana",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/2-qua-23-fim-de-semana-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-23-2b-qua-23-jogada-ensaiada-bt",
+   "quando": "2026-12-23T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Jogada ensaiada",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/2b-qua-23-jogada-ensaiada-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2026-12-23-2b-qua-23-jogada-ensaiada-bt-story",
+   "quando": "2026-12-23T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Jogada ensaiada",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/2b-qua-23-jogada-ensaiada-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-24-3-qui-24-licoes-natal-tenis",
+   "quando": "2026-12-24T12:00:00-03:00",
+   "tipo": "carrossel",
+   "descricao": "Natal: 5 lições que o tênis ensina",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/3-qui-24-licoes-natal-tenis",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-24-3-qui-24-licoes-natal-tenis-story",
+   "quando": "2026-12-24T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Natal: 5 lições que o tênis ensina",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/3-qui-24-licoes-natal-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-24-3b-qui-24-feliz-natal-tenis",
+   "quando": "2026-12-24T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Feliz Natal",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/3b-qui-24-feliz-natal-tenis",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2026-12-24-3b-qui-24-feliz-natal-tenis-story",
+   "quando": "2026-12-24T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Feliz Natal",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/3b-qui-24-feliz-natal-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-25-4-sex-25-familia-bt",
+   "quando": "2026-12-25T12:00:00-03:00",
+   "tipo": "carrossel",
+   "descricao": "Beach tennis em família",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/4-sex-25-familia-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-25-4-sex-25-familia-bt-story",
+   "quando": "2026-12-25T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Beach tennis em família",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/4-sex-25-familia-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-25-4b-sex-25-bate-bola-familia-bt",
+   "quando": "2026-12-25T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Bate-bola em família",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/4b-sex-25-bate-bola-familia-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2026-12-25-4b-sex-25-bate-bola-familia-bt-story",
+   "quando": "2026-12-25T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Bate-bola em família",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/4b-sex-25-bate-bola-familia-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-26-5-sab-26-retrospectiva-finais-tenis",
+   "quando": "2026-12-26T12:00:00-03:00",
+   "tipo": "carrossel",
+   "descricao": "Retrospectiva 2026: as finais do ano",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/5-sab-26-retrospectiva-finais-tenis",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-26-5-sab-26-retrospectiva-finais-tenis-story",
+   "quando": "2026-12-26T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Retrospectiva 2026: as finais do ano",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/5-sab-26-retrospectiva-finais-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-26-5b-sab-26-angulo-curto-tenis",
+   "quando": "2026-12-26T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Ângulo curto cruzado",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/5b-sab-26-angulo-curto-tenis",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2026-12-26-5b-sab-26-angulo-curto-tenis-story",
+   "quando": "2026-12-26T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Ângulo curto cruzado",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/5b-sab-26-angulo-curto-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-27-6-dom-27-dicas-do-ano-bt",
+   "quando": "2026-12-27T12:00:00-03:00",
+   "tipo": "carrossel",
+   "descricao": "As 6 dicas de beach tennis do ano",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/6-dom-27-dicas-do-ano-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-27-6-dom-27-dicas-do-ano-bt-story",
+   "quando": "2026-12-27T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: As 6 dicas de beach tennis do ano",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/6-dom-27-dicas-do-ano-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-27-6b-dom-27-defesa-bt",
+   "quando": "2026-12-27T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Defesa: baixa e firme",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/6b-dom-27-defesa-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2026-12-27-6b-dom-27-defesa-bt-story",
+   "quando": "2026-12-27T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Defesa: baixa e firme",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/6b-dom-27-defesa-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-28-7-seg-28-metas-2027-tenis",
+   "quando": "2026-12-28T12:00:00-03:00",
+   "tipo": "carrossel",
+   "descricao": "Metas 2027 para o seu tênis",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/7-seg-28-metas-2027-tenis",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-28-7-seg-28-metas-2027-tenis-story",
+   "quando": "2026-12-28T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Metas 2027 para o seu tênis",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/7-seg-28-metas-2027-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-28-7b-seg-28-devolve-e-sobe-tenis",
+   "quando": "2026-12-28T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Devolva e suba",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/7b-seg-28-devolve-e-sobe-tenis",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2026-12-28-7b-seg-28-devolve-e-sobe-tenis-story",
+   "quando": "2026-12-28T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Devolva e suba",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-8/7b-seg-28-devolve-e-sobe-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-29-1-ter-29-metas-2027-bt",
+   "quando": "2026-12-29T12:00:00-03:00",
+   "tipo": "carrossel",
+   "descricao": "Metas 2027 para o seu beach tennis",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-9/1-ter-29-metas-2027-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-29-1-ter-29-metas-2027-bt-story",
+   "quando": "2026-12-29T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Metas 2027 para o seu beach tennis",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-9/1-ter-29-metas-2027-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-29-1b-ter-29-smash-ou-lob-bt",
+   "quando": "2026-12-29T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Smash ou lob?",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-9/1b-ter-29-smash-ou-lob-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2026-12-29-1b-ter-29-smash-ou-lob-bt-story",
+   "quando": "2026-12-29T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Smash ou lob?",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-9/1b-ter-29-smash-ou-lob-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-30-2-qua-30-2026-em-numeros-tenis",
+   "quando": "2026-12-30T12:00:00-03:00",
+   "tipo": "carrossel",
+   "descricao": "2026 em números",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-9/2-qua-30-2026-em-numeros-tenis",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-30-2-qua-30-2026-em-numeros-tenis-story",
+   "quando": "2026-12-30T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: 2026 em números",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-9/2-qua-30-2026-em-numeros-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-30-2b-qua-30-retrospectiva-2026-tenis",
+   "quando": "2026-12-30T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Retrospectiva 2026",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-9/2b-qua-30-retrospectiva-2026-tenis",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2026-12-30-2b-qua-30-retrospectiva-2026-tenis-story",
+   "quando": "2026-12-30T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Retrospectiva 2026",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-9/2b-qua-30-retrospectiva-2026-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-31-3-qui-31-resolucoes-2027-bt",
+   "quando": "2026-12-31T12:00:00-03:00",
+   "tipo": "carrossel",
+   "descricao": "5 resoluções para 2027",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-9/3-qui-31-resolucoes-2027-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "imagens": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg"
+   ]
+  },
+  {
+   "id": "2026-12-31-3-qui-31-resolucoes-2027-bt-story",
+   "quando": "2026-12-31T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: 5 resoluções para 2027",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-9/3-qui-31-resolucoes-2027-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-31-3b-qui-31-contagem-2027-bt",
+   "quando": "2026-12-31T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Contagem para 2027",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-9/3b-qui-31-contagem-2027-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2026-12-31-3b-qui-31-contagem-2027-bt-story",
+   "quando": "2026-12-31T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Contagem para 2027",
+   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "pasta": "semana-9/3b-qui-31-contagem-2027-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
   }
  ]
 }
