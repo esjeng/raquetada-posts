@@ -2689,19 +2689,20 @@
    "quando": "2026-12-25T18:00:00-03:00",
    "tipo": "reels",
    "descricao": "Bate-bola em família",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "sha": "f08ace6ec56c08f6fe8893cfee60a382a016e934",
    "pasta": "semana-8/4b-sex-25-bate-bola-familia-bt",
    "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
-   "capa": "capa-reel.jpg"
+   "capa": "capa-reel.jpg",
+   "ia": true
   },
   {
    "id": "2026-12-25-4b-sex-25-bate-bola-familia-bt-story",
    "quando": "2026-12-25T18:00:00-03:00",
    "tipo": "story",
    "descricao": "Story: Bate-bola em família",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "sha": "f08ace6ec56c08f6fe8893cfee60a382a016e934",
    "pasta": "semana-8/4b-sex-25-bate-bola-familia-bt",
    "aprovado": true,
    "imagem": "story.jpg"
@@ -2738,19 +2739,20 @@
    "quando": "2026-12-26T18:00:00-03:00",
    "tipo": "reels",
    "descricao": "Ângulo curto cruzado",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "sha": "28c94109447849373260b63868a747ae200eea8e",
    "pasta": "semana-8/5b-sab-26-angulo-curto-tenis",
    "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
-   "capa": "capa-reel.jpg"
+   "capa": "capa-reel.jpg",
+   "ia": true
   },
   {
    "id": "2026-12-26-5b-sab-26-angulo-curto-tenis-story",
    "quando": "2026-12-26T18:00:00-03:00",
    "tipo": "story",
    "descricao": "Story: Ângulo curto cruzado",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "sha": "28c94109447849373260b63868a747ae200eea8e",
    "pasta": "semana-8/5b-sab-26-angulo-curto-tenis",
    "aprovado": true,
    "imagem": "story.jpg"
@@ -2787,19 +2789,20 @@
    "quando": "2026-12-27T18:00:00-03:00",
    "tipo": "reels",
    "descricao": "Defesa: baixa e firme",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "sha": "28c94109447849373260b63868a747ae200eea8e",
    "pasta": "semana-8/6b-dom-27-defesa-bt",
    "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
-   "capa": "capa-reel.jpg"
+   "capa": "capa-reel.jpg",
+   "ia": true
   },
   {
    "id": "2026-12-27-6b-dom-27-defesa-bt-story",
    "quando": "2026-12-27T18:00:00-03:00",
    "tipo": "story",
    "descricao": "Story: Defesa: baixa e firme",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "sha": "28c94109447849373260b63868a747ae200eea8e",
    "pasta": "semana-8/6b-dom-27-defesa-bt",
    "aprovado": true,
    "imagem": "story.jpg"
@@ -2836,19 +2839,20 @@
    "quando": "2026-12-28T18:00:00-03:00",
    "tipo": "reels",
    "descricao": "Devolva e suba",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "sha": "28c94109447849373260b63868a747ae200eea8e",
    "pasta": "semana-8/7b-seg-28-devolve-e-sobe-tenis",
    "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
-   "capa": "capa-reel.jpg"
+   "capa": "capa-reel.jpg",
+   "ia": true
   },
   {
    "id": "2026-12-28-7b-seg-28-devolve-e-sobe-tenis-story",
    "quando": "2026-12-28T18:00:00-03:00",
    "tipo": "story",
    "descricao": "Story: Devolva e suba",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "sha": "28c94109447849373260b63868a747ae200eea8e",
    "pasta": "semana-8/7b-seg-28-devolve-e-sobe-tenis",
    "aprovado": true,
    "imagem": "story.jpg"
@@ -2885,19 +2889,20 @@
    "quando": "2026-12-29T18:00:00-03:00",
    "tipo": "reels",
    "descricao": "Smash ou lob?",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "sha": "28c94109447849373260b63868a747ae200eea8e",
    "pasta": "semana-9/1b-ter-29-smash-ou-lob-bt",
    "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
-   "capa": "capa-reel.jpg"
+   "capa": "capa-reel.jpg",
+   "ia": true
   },
   {
    "id": "2026-12-29-1b-ter-29-smash-ou-lob-bt-story",
    "quando": "2026-12-29T18:00:00-03:00",
    "tipo": "story",
    "descricao": "Story: Smash ou lob?",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "sha": "28c94109447849373260b63868a747ae200eea8e",
    "pasta": "semana-9/1b-ter-29-smash-ou-lob-bt",
    "aprovado": true,
    "imagem": "story.jpg"
@@ -2934,19 +2939,20 @@
    "quando": "2026-12-30T18:00:00-03:00",
    "tipo": "reels",
    "descricao": "Retrospectiva 2026",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "sha": "28c94109447849373260b63868a747ae200eea8e",
    "pasta": "semana-9/2b-qua-30-retrospectiva-2026-tenis",
    "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
-   "capa": "capa-reel.jpg"
+   "capa": "capa-reel.jpg",
+   "ia": true
   },
   {
    "id": "2026-12-30-2b-qua-30-retrospectiva-2026-tenis-story",
    "quando": "2026-12-30T18:00:00-03:00",
    "tipo": "story",
    "descricao": "Story: Retrospectiva 2026",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "sha": "28c94109447849373260b63868a747ae200eea8e",
    "pasta": "semana-9/2b-qua-30-retrospectiva-2026-tenis",
    "aprovado": true,
    "imagem": "story.jpg"
@@ -2983,19 +2989,20 @@
    "quando": "2026-12-31T18:00:00-03:00",
    "tipo": "reels",
    "descricao": "Contagem para 2027",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "sha": "401f4b8b161a7d2ea54435aa2b89fecb981ef3dc",
    "pasta": "semana-9/3b-qui-31-contagem-2027-bt",
    "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
-   "capa": "capa-reel.jpg"
+   "capa": "capa-reel.jpg",
+   "ia": true
   },
   {
    "id": "2026-12-31-3b-qui-31-contagem-2027-bt-story",
    "quando": "2026-12-31T18:00:00-03:00",
    "tipo": "story",
    "descricao": "Story: Contagem para 2027",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "sha": "401f4b8b161a7d2ea54435aa2b89fecb981ef3dc",
    "pasta": "semana-9/3b-qui-31-contagem-2027-bt",
    "aprovado": true,
    "imagem": "story.jpg"
