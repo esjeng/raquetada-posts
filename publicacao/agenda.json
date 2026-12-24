@@ -2998,6 +2998,167 @@
    "pasta": "semana-9/3b-qui-31-contagem-2027-bt",
    "aprovado": true,
    "imagem": "story.jpg"
+  },
+  {
+   "id": "2027-01-01-1-sex-01-5-golpes-do-tenis-tenis",
+   "quando": "2027-01-01T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "5 golpes do tênis (Ano-Novo)",
+   "sha": "90d17771af773e1540a359c04ea86c302f6b9ddc",
+   "pasta": "semana-10/1-sex-01-5-golpes-do-tenis-tenis",
+   "aprovado": false,
+   "ia": true,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2027-01-01-1-sex-01-5-golpes-do-tenis-tenis-story",
+   "quando": "2027-01-01T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: 5 golpes do tênis (Ano-Novo)",
+   "sha": "90d17771af773e1540a359c04ea86c302f6b9ddc",
+   "pasta": "semana-10/1-sex-01-5-golpes-do-tenis-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2027-01-02-2-sab-02-tenis-x-beach-tennis-bt",
+   "quando": "2027-01-02T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Tênis x beach tennis: o que muda",
+   "sha": "90d17771af773e1540a359c04ea86c302f6b9ddc",
+   "pasta": "semana-10/2-sab-02-tenis-x-beach-tennis-bt",
+   "aprovado": false,
+   "ia": true,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2027-01-02-2-sab-02-tenis-x-beach-tennis-bt-story",
+   "quando": "2027-01-02T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Tênis x beach tennis: o que muda",
+   "sha": "90d17771af773e1540a359c04ea86c302f6b9ddc",
+   "pasta": "semana-10/2-sab-02-tenis-x-beach-tennis-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2027-01-03-3-dom-03-posicao-de-trofeu-tenis",
+   "quando": "2027-01-03T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Posição de troféu no saque",
+   "sha": "90d17771af773e1540a359c04ea86c302f6b9ddc",
+   "pasta": "semana-10/3-dom-03-posicao-de-trofeu-tenis",
+   "aprovado": false,
+   "ia": true,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2027-01-03-3-dom-03-posicao-de-trofeu-tenis-story",
+   "quando": "2027-01-03T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Posição de troféu no saque",
+   "sha": "90d17771af773e1540a359c04ea86c302f6b9ddc",
+   "pasta": "semana-10/3-dom-03-posicao-de-trofeu-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2027-01-04-4-seg-04-gancho-bt",
+   "quando": "2027-01-04T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "O golpe do gancho",
+   "sha": "90d17771af773e1540a359c04ea86c302f6b9ddc",
+   "pasta": "semana-10/4-seg-04-gancho-bt",
+   "aprovado": false,
+   "ia": true,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2027-01-04-4-seg-04-gancho-bt-story",
+   "quando": "2027-01-04T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: O golpe do gancho",
+   "sha": "90d17771af773e1540a359c04ea86c302f6b9ddc",
+   "pasta": "semana-10/4-seg-04-gancho-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2027-01-05-5-ter-05-slice-de-backhand-tenis",
+   "quando": "2027-01-05T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Backhand com slice: quando usar",
+   "sha": "90d17771af773e1540a359c04ea86c302f6b9ddc",
+   "pasta": "semana-10/5-ter-05-slice-de-backhand-tenis",
+   "aprovado": false,
+   "ia": true,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2027-01-05-5-ter-05-slice-de-backhand-tenis-story",
+   "quando": "2027-01-05T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Backhand com slice: quando usar",
+   "sha": "90d17771af773e1540a359c04ea86c302f6b9ddc",
+   "pasta": "semana-10/5-ter-05-slice-de-backhand-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2027-01-06-6-qua-06-bola-no-corpo-bt",
+   "quando": "2027-01-06T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Bola no corpo: saia do aperto",
+   "sha": "90d17771af773e1540a359c04ea86c302f6b9ddc",
+   "pasta": "semana-10/6-qua-06-bola-no-corpo-bt",
+   "aprovado": false,
+   "ia": true,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2027-01-06-6-qua-06-bola-no-corpo-bt-story",
+   "quando": "2027-01-06T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Bola no corpo: saia do aperto",
+   "sha": "90d17771af773e1540a359c04ea86c302f6b9ddc",
+   "pasta": "semana-10/6-qua-06-bola-no-corpo-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2027-01-07-7-qui-07-ponto-de-contato-tenis",
+   "quando": "2027-01-07T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Ponto de contato na frente do corpo",
+   "sha": "90d17771af773e1540a359c04ea86c302f6b9ddc",
+   "pasta": "semana-10/7-qui-07-ponto-de-contato-tenis",
+   "aprovado": false,
+   "ia": true,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2027-01-07-7-qui-07-ponto-de-contato-tenis-story",
+   "quando": "2027-01-07T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Ponto de contato na frente do corpo",
+   "sha": "90d17771af773e1540a359c04ea86c302f6b9ddc",
+   "pasta": "semana-10/7-qui-07-ponto-de-contato-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
   }
  ]
 }
