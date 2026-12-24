@@ -3642,6 +3642,75 @@
    "pasta": "semana-13/7-qui-28-40-a-40-bt",
    "aprovado": false,
    "imagem": "story.jpg"
+  },
+  {
+   "id": "2027-01-29-1-sex-29-ponto-importante-tenis",
+   "quando": "2027-01-29T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Ponto importante: controle a pressão",
+   "sha": "a980b1eac979d2f0d4a2d0a6b5189111e82953cb",
+   "pasta": "semana-14/1-sex-29-ponto-importante-tenis",
+   "aprovado": false,
+   "ia": true,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2027-01-29-1-sex-29-ponto-importante-tenis-story",
+   "quando": "2027-01-29T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Ponto importante: controle a pressão",
+   "sha": "a980b1eac979d2f0d4a2d0a6b5189111e82953cb",
+   "pasta": "semana-14/1-sex-29-ponto-importante-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2027-01-30-2-sab-30-chegue-pare-e-bata-bt",
+   "quando": "2027-01-30T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Chegue, pare e bata",
+   "sha": "a980b1eac979d2f0d4a2d0a6b5189111e82953cb",
+   "pasta": "semana-14/2-sab-30-chegue-pare-e-bata-bt",
+   "aprovado": false,
+   "ia": true,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2027-01-30-2-sab-30-chegue-pare-e-bata-bt-story",
+   "quando": "2027-01-30T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Chegue, pare e bata",
+   "sha": "a980b1eac979d2f0d4a2d0a6b5189111e82953cb",
+   "pasta": "semana-14/2-sab-30-chegue-pare-e-bata-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2027-01-31-3-dom-31-3-licoes-dos-campeoes-tenis",
+   "quando": "2027-01-31T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Final do Australian Open: 3 lições dos campeões",
+   "sha": "a980b1eac979d2f0d4a2d0a6b5189111e82953cb",
+   "pasta": "semana-14/3-dom-31-3-licoes-dos-campeoes-tenis",
+   "aprovado": false,
+   "ia": true,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2027-01-31-3-dom-31-3-licoes-dos-campeoes-tenis-story",
+   "quando": "2027-01-31T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Final do Australian Open: 3 lições dos campeões",
+   "sha": "a980b1eac979d2f0d4a2d0a6b5189111e82953cb",
+   "pasta": "semana-14/3-dom-31-3-licoes-dos-campeoes-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
   }
  ]
 }
