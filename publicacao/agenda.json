@@ -2587,6 +2587,28 @@
    "imagem": "story.jpg"
   },
   {
+   "id": "2026-12-23-extra-cada-quadra-um-solado-tenis",
+   "quando": "2026-12-23T23:25:00-03:00",
+   "tipo": "reels",
+   "descricao": "Cada quadra, um solado",
+   "sha": "04480ccacd63c9314d51ea139767414a54794ce7",
+   "pasta": "semana-8/extra-qua-23-cada-quadra-um-solado-tenis",
+   "aprovado": true,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg"
+  },
+  {
+   "id": "2026-12-23-extra-cada-quadra-um-solado-tenis-story",
+   "quando": "2026-12-23T23:25:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Cada quadra, um solado",
+   "sha": "04480ccacd63c9314d51ea139767414a54794ce7",
+   "pasta": "semana-8/extra-qua-23-cada-quadra-um-solado-tenis",
+   "aprovado": true,
+   "imagem": "story.jpg"
+  },
+  {
    "id": "2026-12-24-3-qui-24-licoes-natal-tenis",
    "quando": "2026-12-24T12:00:00-03:00",
    "tipo": "carrossel",
