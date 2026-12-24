@@ -1,9 +1,9 @@
 # Reels 3D com avatares e narração (@raquetada.br)
 
-Gerador dos reels de janeiro/2027: avatares "ela" e "ele", quadra ou areia, legendas em karaokê, música, efeitos e narração.
+Gerador dos reels de 24 a 31/12/2026 (números 124 a 131) e de janeiro/2027 (1 a 31): avatares "ela" e "ele", quadra ou areia, legendas em karaokê, música, efeitos e narração.
 
 ## Pastas
-- `jan/`: montagem e desenho. `roteiro.py` (falas), `reels/rNN.py` (cenas de cada reel), `reel.py` (prévia e vídeo final), `posts.py` (legendas), `capas.py` (capa e story), `publica.py` (leva para a agenda com `aprovado: false`).
+- `jan/`: montagem e desenho. `roteiro.py` (falas), `reels/rNN.py` (cenas de cada reel), `reel.py` (prévia e vídeo final), `posts.py` (legendas), `capas.py` (capa e story), `publica.py` (leva para a agenda com `aprovado: false`), `publica_dez.py` (troca a mídia de posts que já estão na agenda: `midia` antes da aprovação, `agenda` depois do "aprovado").
 - `voz/`: narração. Voz 4 = Supertonic 3, voz M1 (`sid=5`), velocidade base 1,08.
 - `r3d/`: leitura dos movimentos capturados (`bvh.py`, `mot4.py`).
 - `mg.py` (música e efeitos) está em `scripts/motion/`.
@@ -20,11 +20,17 @@ Os caminhos são absolutos: `jan/` → `/home/claude/jan`, `voz/` → `/home/cla
 
 ## Fazer um reel
 1. Escrever as falas em `jan/roteiro.py` e as cenas em `jan/reels/rNN.py`.
-2. Narração: `python3 gera.py 0 1 6 NN.0 NN.1 …` → `medir2.py 0 1 NN.0 …` → `monta4.py NN.0 …` → `confere.py 0 1`.
-3. Prévia em folha: `python3 reel.py NN f 1.1`. Vídeo final: `python3 reel.py NN r`.
+2. Narração: `bash lote.sh NN.0 NN.1 …` faz tudo (gera, mede, desacelera o que ficou rápido e monta). Passo a passo: `python3 gera.py 0 1 6 NN.0 NN.1 …` → `medir2.py 0 1 NN.0 …` → `monta4.py NN.0 …` → `confere.py 0 1`.
+3. Prévia em folha: `python3 reel.py NN f 1.1`. Só algumas cenas: `python3 cena.py NN 0:.5,2.1 3:1.4`. Vídeo final: `python3 reel.py NN r`.
 4. `capas.py NN`, `asr.py NN` e `publica.py NN`.
 
 ## Pronúncia (em `voz/fala4.py`)
 - `EN`: termos em inglês escritos como o brasileiro fala (smash → isméchi, backhand → béqui réndi).
 - `FIX`: vogal aberta ou fechada forçada com acento (olho → ôlho, gelo → gêlo, mede → méde), depois de medir os formantes com `vogais.py`.
 - "para" vira "pra" só na fala; a legenda mantém "para".
+
+## Temas (opções das cenas)
+- Natal: `NATAL=1` no arquivo do reel põe os gorros; efeitos `tree` (árvore), `gift` (presente) e `pisca` (varal de luzes).
+- Réveillon: `s.k['branco']=1` (roupa branca), `s.k['sky']='noite'` (praia à noite) e efeito `fire` (fogos).
+- Família: em `s.act(..., kt='avo' ou 'neta', esc=[escala, x, z])`.
+- Taças: efeito `taca`. Rede que abaixa: `netdrop`.

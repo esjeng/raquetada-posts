@@ -94,7 +94,7 @@ def backstep(o,p,a,b,dist,ph,n=4,h=.10):
     if p<=a-.02 or p>=b+.30: return o
     pos=dist*k; st=dist/n
     for sd,f0 in(("aL",ph),("aR",ph+.5)):
-        x=pos/st+f0; i=np.floor(x); u=x-i; go=float(ss(np.clip((u-.45)/.5,0,1))); foot=(i+go-f0)*st-pos; foot=np.clip(foot,-st*.62,st*.62)*float(ss((p-a)/.2)*(1-ss((p-b)/.28))); o[sd]=o[sd]+np.array([0,h*np.sin(PI*np.clip((u-.45)/.5,0,1))*float(ss((p-a)/.15)*(1-ss((p-b)/.2))),foot])
+        x=pos/st+f0; i=np.floor(x); u=x-i; go=float(ss(np.clip((u-.45)/.5,0,1))); foot=(i+go-f0)*st-pos; foot=np.clip(foot,-abs(st)*.62,abs(st)*.62)*float(ss((p-a)/.2)*(1-ss((p-b)/.28))); o[sd]=o[sd]+np.array([0,h*np.sin(PI*np.clip((u-.45)/.5,0,1))*float(ss((p-a)/.15)*(1-ss((p-b)/.2))),foot])
     o["root"]=o["root"]+np.array([0,-.035*float(ss((p-a)/.2)*(1-ss((p-b)/.3))),0]); return o
 # ---------------------------------------------------------------- corrida e deslocamento (CMU) com raquete na mão
 @functools.lru_cache(None)
@@ -227,7 +227,7 @@ def pack(scenes,out,meta):
     os.makedirs(out,exist_ok=True); D=[]; off=0; S=[]; t0=0.
     for s in scenes:
         A=[]
-        for a in s.A+[dict(kit=k,raw=f,o={}) for k,f in getattr(s,"raw",[])]: X=record(a["raw"] if "raw" in a else make(a["m"],a["kit"],a["look"],a["face"],a["post"]),s.W,s.dur,Bod(a["kit"]),a["kit"][0]=="F"); A.append(dict(kit=a['kit'],off=off,n=len(X),**a['o'])); D.append(X.ravel()); off+=X.size
+        for a in s.A+[dict(kit=r[0],raw=r[1],o=r[2] if len(r)>2 else {}) for r in getattr(s,"raw",[])]: X=record(a["raw"] if "raw" in a else make(a["m"],a["kit"],a["look"],a["face"],a["post"]),s.W,s.dur,Bod(a["kit"]),a["kit"][0]=="F"); A.append(dict(kit=a['kit'],off=off,n=len(X),**a['o'])); D.append(X.ravel()); off+=X.size
         d=dict(t0=round(t0,4),dur=round(s.dur,4),env=s.env,floor=s.floor,act=A,fx=s.fx,ov=s.ov,cam=s.cam,**s.k)
         if s.b: b,vis,o=s.b; n=int(np.ceil(s.dur*SR))+3; X=np.array([b(s.W(i/SR)) for i in range(n)],np.float32); d['ball']=dict(off=off,n=n,**({'vis':vis} if vis else {}),**o); D.append(X.ravel()); off+=X.size
         S.append(d); t0+=s.dur

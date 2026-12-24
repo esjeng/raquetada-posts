@@ -37,7 +37,22 @@ CTA="❤️ Curta, compartilhe com quem joga com você e siga @raquetada.br para
 CRED="Créditos: golpes adaptados de Tennis-MoCap, de J. D. Pulgarin-Giraldo et al. (github.com/jdpulgarin/Tennis-MoCap), CC BY-SA 3.0. Demais movimentos: mocap.cs.cmu.edu. Este vídeo segue a licença CC BY-SA 3.0 (creativecommons.org/licenses/by-sa/3.0)."
 DIA=["seg","ter","qua","qui","sex","sab","dom"]
 import datetime
+# dezembro/2026 refeito com avatares: mesma pasta e mesma legenda do post original + crédito dos movimentos
+DEZ={124:("semana-8/3b-qui-24-feliz-natal-tenis","FELIZ NATAL",["BOAS","*FESTAS!*"],["Toque no Reel e veja","*nossa árvore de bolinhas*"]),
+125:("semana-8/4b-sex-25-bate-bola-familia-bt","FELIZ NATAL",["BATE-BOLA","*EM FAMÍLIA*"],["Toque no Reel e veja","*3 jogos para hoje*"]),
+126:("semana-8/5b-sab-26-angulo-curto-tenis","NOVO REEL",["ABRA A QUADRA","*INTEIRA*"],["Toque no Reel e veja","*o ângulo curto cruzado*"]),
+127:("semana-8/6b-dom-27-defesa-bt","NOVO REEL",["ELES VÃO ATACAR?","*DEFENDA ASSIM*"],["Toque no Reel e veja","*os 3 passos*"]),
+128:("semana-8/7b-seg-28-devolve-e-sobe-tenis","NOVO REEL",["SEGUNDO SAQUE","*FRACO?*"],["Toque no Reel e veja","*como devolver e subir*"]),
+129:("semana-9/1b-ter-29-smash-ou-lob-bt","NOVO REEL",["SMASH","*OU LOB?*"],["Toque no Reel e decida","*em 1 segundo*"]),
+130:("semana-9/2b-qua-30-retrospectiva-2026-tenis","NOVO REEL",["RETROSPECTIVA","*2026*"],["Toque no Reel e relembre","*os campeões do ano*"]),
+131:("semana-9/3b-qui-31-contagem-2027-bt","ANO NOVO",["ÚLTIMO PONTO","*DE 2026*"],["Toque no Reel e conte","*a sua meta para 2027*"])}
+def info_dez(n):
+    import subprocess; pasta,over,st,sc=DEZ[n]; g=lambda f: subprocess.run(["git","-C","/home/claude/raquetada-posts","show",f"536f79e7312d7c2db21f3814b68e16d77b4468e3:{pasta}/{f}"],capture_output=True,text=True).stdout
+    c=g("caption.txt") or open(f"/home/claude/raquetada-posts/{pasta}/caption.txt",encoding="utf-8").read(); h=g("legenda.txt") or open(f"/home/claude/raquetada-posts/{pasta}/legenda.txt",encoding="utf-8").read(); cab=h[:h.index(c.strip()[:30])]
+    if "Créditos:" not in c: i=c.rstrip().rfind("\n\n#"); c=c[:i]+"\n\n"+CRED+c.rstrip()[i:]+"\n"
+    return dict(n=n,sp="tenis" if pasta.endswith("tenis") else "bt",data=f"2026-12-{n-100}",pasta=pasta,desc=(g("meta.txt") or open(f"/home/claude/raquetada-posts/{pasta}/meta.txt",encoding="utf-8").read()).strip(),caption=c,cab=cab,story=dict(over=over,titulo=st,cta=sc))
 def info(n):
+    if n>100: return info_dez(n)
     d=datetime.date(2027,1,n); wd=DIA[d.weekday()]; sp="tenis" if n%2 else "bt"; w=(n-1)//7; slug,desc,tit,corpo,perg,tags,st,sc,ad=P[n]
     return dict(n=n,sp=sp,data=d.isoformat(),pasta=f"semana-{10+w}/{(n-1)%7+1}-{wd}-{n:02d}-{slug}-{sp}",desc=desc,caption=f"{tit}\n\n{corpo}\n\n{perg}\n\n{CTA}\n\n{CRED}\n\n{tags} #raquetada\n",cab=f"{'SÁB' if wd=='sab' else wd.upper()} {n:02d}/01 · 18h · Reel · {'Tênis' if sp=='tenis' else 'Beach tennis'} · Story às 18h\nAdesivo no story: {ad}\n\n",story=dict(over="NOVO REEL",titulo=st,cta=sc),lote=w+1)
 if __name__=="__main__":

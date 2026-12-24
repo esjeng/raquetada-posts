@@ -3,6 +3,7 @@ import sys,json,os,hashlib,subprocess; sys.path[:0]=["/home/claude/voz"]; import
 from fala4 import *; from gera import itens,cod,vel_de,SID,VEL,PAS; from medir2 import certo; from vogais import AE,FE,AO,FO
 OUT="/home/claude/jan/voz4/"; os.makedirs(OUT,exist_ok=True); SR=44100
 FXV="highpass=f=70,equalizer=f=260:t=q:w=1.1:g=-2,equalizer=f=3400:t=q:w=1:g=2,highshelf=f=9500:g=1.5,deesser=i=0.25,acompressor=threshold=-20dB:ratio=2.6:attack=6:release=120:makeup=1.6"
+PAUSA={"Cinco! Quatro! Três! Dois! Um!":.40}
 ALVO={".":.27,"?":.30,"!":.28,";":.18}
 ING={x for v in EN.values() for x in v.split()}|{"pra","pro","pras","pros","quê"}|set(FIX.values())
 def chave(l): return hashlib.md5(("st3-5|"+l).encode()).hexdigest()[:14]
@@ -59,7 +60,7 @@ def monta(l,k,X):
         if v-u>=.04: S[i][1],S[i+1][0]=u,v            # palavra termina onde o silêncio começa
         elif S[i+1][0]<S[i][1]: S[i][1]=S[i+1][0]
         if not p: continue
-        al=ALVO[p[-1]]
+        al=PAUSA.get(l,ALVO[p[-1]])
         if b<=.10 and v-u<al: ins.append(((u+v)/2,al-(v-u),i))
     o=[]; c=0
     for m,g,i in ins:

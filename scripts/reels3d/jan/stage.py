@@ -58,7 +58,7 @@ def tact(s,K):
 def tac(s,K,zn,y=1395):
     """visão por trás e de cima com os pés em z=zn logo acima da legenda: K=[(t, x, altura, z, alvo x, fov)]"""
     L=[]
-    for t,x,h,z,lx,fo in K: q=(y-960)/960*np.tan(fo*D2R/2); a=np.arctan2(h,z-zn)-np.arctan(q); L.append((t,x,h,z,lx,0,z-h/np.tan(a),fo,0))
+    for k in K: t,x,h,z,lx,fo=k[:6]; zz=k[6] if len(k)>6 else zn; q=(y-960)/960*np.tan(fo*D2R/2); a=np.arctan2(h,z-zz)-np.arctan(q); L.append((t,x,h,z,lx,0,z-h/np.tan(a),fo,0))
     return s.free(L)
 def freeze(tc,p=-.004,dur=2.2,rate=.0022,a=.10,ramp=.14,after=1.):
     """corre até tc e quase congela em p por dur segundos"""
@@ -66,7 +66,8 @@ def freeze(tc,p=-.004,dur=2.2,rate=.0022,a=.10,ramp=.14,after=1.):
 # ---------------------------------------------------------------- narração e tempo
 class Tex:
     def __init__(s,n): s.n=n; s.sport,s.L=R[n]; s.v=[say(l) for l in s.L]; s.lead=.20; s.tail=.30
-    def D(s,i,lead=None,tail=None): return (s.lead if lead is None else lead)+s.v[i]["dur"]+(s.tail if tail is None else tail)
+    tails={}
+    def D(s,i,lead=None,tail=None): return (s.lead if lead is None else lead)+s.v[i]["dur"]+(s.tails.get(i,s.tail) if tail is None else tail)
     def w(s,i,word,k=0,lead=None):
         N=lambda x:x[2].lower().strip('.,:;!?'); W=[x for x in s.v[i]["words"] if N(x)==word.lower()] or [x for x in s.v[i]["words"] if N(x).startswith(word.lower())]; return (s.lead if lead is None else lead)+W[k][0]
 # ---------------------------------------------------------------- encerramento "toca aqui" (tênis e areia)
@@ -92,3 +93,25 @@ def ask(L,sport,lines,size=92,swap=False,z=None):
     """pergunta final: os dois de frente"""
     s=Scene(L,'ten' if sport=='ten' else 'bea'); z=z or (11.6 if sport=='ten' else 6.0); duo(s,z,kF="F" if sport=='ten' else "Fb",kM="M" if sport=='ten' else "Mb",swap=swap); a0=180 if sport=='ten' else 0; q=-1 if swap else 1
     shot(s,[(0,0,0,a0+16*q,5,5.3),(L,0,0,a0-12*q,5,4.9)],a=[0,0,z]); s.k['shade']=560; return s.o('title',lines=lines,y=330,size=size)
+# ---------------------------------------------------------------- aceno para a câmera (CMU 141_16), raquete na mão esquerda
+def waver(kit,pos,yaw=0.,t0=.40,k=.92,fa=(.35,.35,1)):
+    c=C_("141_16",hz=60,sm=1.0); B=Bod(kit); org=rootat(c,1.5); st=dict(sp=Spin(3.6,.6),lp=None)
+    def f(p):
+        pp=at(c,float(np.clip(t0+p*k,.02,c.T-.05)),-.80+yaw*D2R,(pos[0],0,pos[1]),B,org); q=Ro.from_quat(pp["Q"][Ji["LeftHand"]]); T=rkframe(q.apply([.30,-.10,.92]),q.apply([0,1,0])); dt=.02 if st['lp'] is None else max(1e-4,p-st['lp']); st['lp']=p; e=st['sp'].step(T,min(dt,.05)); o=build(pp,B,racket=(e.apply([0,1,0]),e.apply([0,0,1])),rkhand="L"); o["fa"]=list(fa); return o
+    return f
+def luzes(s,z=18.7,y=3.05,x=16.,n=8,t0=-9,sag=.45):
+    """pisca-pisca no alto da lona do fundo"""
+    P=[[float(-x+2*x*i/n),y,z] for i in range(n+1)]; s.f('pisca',P=P,t0=t0,sag=sag,r=.10,dx=.62); return s
+def runhit(kit,nm,k,pos,lead=.55,kv=.95,t1=3.2,head=180.,side=1,yaw=0.,pre=(1.1,.62)):
+    """chega correndo na direção head e bate em pos (contato em p=0); devolve (movimento, golpe)"""
+    h=hit(kit,nm,k,pos,side,yaw,pre=pre); q=h.f(-lead)["root"]; r=run(kit,-lead,(float(q[0]),float(q[2])),head=head,k=kv,t1=t1); return seq([(-9,r),(-lead,h)],w=.36),h
+# ---------------------------------------------------------------- troca no ar entre os quatro, com contatos em instantes escolhidos da cena
+def troca(s,tt,cor=(3.9,4.3),lk=True):
+    """tt: instantes de cena dos contatos (até 6); devolve os contatos [(p,posição)]"""
+    n=len(tt); K=[("Fb","lvargas_VDerecha",1,(-.6,cor[0]),1),("My","jpcardona_VDerecha",4,(.4,-cor[0]),-1),("Mb","jarua_VReves",3,(1.7,cor[1]),1),("Fy","mrios_VDerecha",3,(-1.6,-cor[0]),-1)]; H=[hit(k,nm,q,p,sd) for k,nm,q,p,sd in K]; C=[racketpt(h,k[0],0) for h,k in zip(H,K)]; f=lambda a,b: tfit(a,b,.62,9.8,'bea',.14)
+    P=[0.]
+    for i in range(1,n): P.append(P[-1]+f(C[(i-1)%4],C[i%4]))
+    s0=V(-.4,1.3,-4.6); Ti=f(s0,C[0]); B=Ball('bea'); B.add(-Ti,s0); [B.add(0.,C[0]) if i==0 else B.fly(P[i]-P[i-1],C[i%4]) for i in range(n)]; B.fly(f(C[(n-1)%4],V(0,1.2,5*(-1)**(n))) if 0 else .8,V(0,1.4,5.2 if (n-1)%2 else -5.2)); s.W=through([(tt[0]-1.2,-1.2)]+[(t,p) for t,p in zip(tt,P)]+[(tt[-1]+1.,P[-1]+.9)])
+    for j,(k,h) in enumerate(zip(K,H)):
+        q=[P[i] for i in range(j,n,4)] or [99.]; m=fmap(h,(lambda a: lambda p:p-a)(q[0])) if len(q)==1 else seq([(-99,fmap(h,(lambda a: lambda p:p-a)(q[0])))]+[(b-.95,fmap(h,(lambda a: lambda p:p-a)(b))) for b in q[1:]],w=.40); s.act(k[0],m,look=(lambda p:(B(p),.75)) if lk else None)
+    s.ball(B); CT=[(P[i],C[i%4]) for i in range(n)]; [contact(s,p,c,.9) for p,c in CT]; return CT

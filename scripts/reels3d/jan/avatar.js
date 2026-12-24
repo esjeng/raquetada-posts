@@ -87,6 +87,11 @@ function makeRacket(par) {
   const st = new THREE.Mesh(new THREE.CircleGeometry(1, 40), new THREE.MeshBasicMaterial({ map: t, transparent: true, side: THREE.DoubleSide, depthWrite: false })); st.scale.set(W_, H_, 1); st.position.y = C_; g.add(st); return g;
 }
 // ---------- cabeça ----------
+function santaHat(par, M) { // gorro: aba branca, cone que dobra para o lado e pompom (usado só com S.natal)
+  const g = new THREE.Group(); par.add(g); g.visible = false; const red = toon('#D7263D', { side: THREE.DoubleSide }), wh = toon('#FFFFFF');
+  const C = [[0, .018, -.004, .1235], [0, .050, -.005, .1245], [0, .080, -.008, .117], [.004, .108, -.013, .102], [.013, .136, -.020, .083], [.030, .158, -.028, .064], [.056, .170, -.036, .048], [.086, .167, -.042, .036], [.110, .150, -.046, .027], [.124, .127, -.047, .019]], P = C.map(c => new V3(c[0], c[1], c[2])), cv_ = new THREE.CatmullRomCurve3(P), N = 22, L = new Loft(g, N, 26, red, 1), R = []; let X = new V3(0, 0, 1);
+  for (let i = 0; i < N; i++) { const u = i / (N - 1), t = cv_.getTangent(u); X = X.clone().addScaledVector(t, -X.dot(t)).normalize(); const q = u * (C.length - 1), k = Math.min(C.length - 2, Math.floor(q)), r = mixn(C[k][3], C[k + 1][3], q - k); R.push({ c: cv_.getPoint(u), x: X, z: t.clone().cross(X), rx: r * 1.03, rz: r * .965, p: 1 }); } L.set(R);
+  const b = add(g, new THREE.TorusGeometry(.1215, .0195, 14, 48), wh, 1); b.rotation.x = Math.PI / 2; b.scale.set(.965, 1.03, 1.15); b.position.set(0, .030, -.004); const pm = add(g, new THREE.SphereGeometry(.030, 18, 14), wh, 1); pm.position.set(.129, .108, -.048); g.rotation.x = -.10; return g; }
 function makeHead(par, K) {
   const g = new THREE.Group(); par.add(g); const k = new THREE.Group(); g.add(k); k.position.set(0, .112, .012); k.scale.setScalar(K.head); const M = K.male;
   const sk = new THREE.SphereGeometry(.105, 40, 32), P = sk.attributes.position; for (let i = 0; i < P.count; i++) { let x = P.getX(i) / .105, y = P.getY(i) / .105, z = P.getZ(i) / .105; const d = cl(-y); x *= (M ? .93 : .90) * (1 - (M ? .17 : .30) * Math.pow(d, M ? 2.2 : 1.5)); z = z * (z > 0 ? .96 : 1.02) * (1 - .10 * d) + (M ? .13 : .10) * d; y *= y < 0 ? (M ? 1.17 : 1.12) : 1.02; P.setXYZ(i, x * .105, y * .105, z * .105); } sk.computeVertexNormals(); add(k, sk, toon(K.skin), 1);
@@ -104,14 +109,14 @@ function makeHead(par, K) {
   const mo = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([-1, -.5, 0, .5, 1].map(u => new V3(u * .021, -.0555 + .0065 * u * u, .1005 - .006 * u * u))), 16, .0026, 8), eye); mo.position.z = M ? .0045 : 0; k.add(mo); g.mouth = mo;
   const op = new THREE.Mesh(new THREE.SphereGeometry(1, 20, 14), new THREE.MeshBasicMaterial({ color: '#5A1F1B' })); op.position.set(0, -.0555, M ? .1000 : .0960); op.visible = false; k.add(op); g.open = op;
   if (M) { // faixa de cabeça
-    const hb = add(k, new THREE.TorusGeometry(.1015, .0062, 12, 56), toon(AC), 1); hb.rotation.x = Math.PI / 2 - .10; hb.scale.set(.965, 1.05, 2.3); hb.position.set(0, .044, -.001); { const q = hb.geometry.attributes.position; for (let i = 0; i < q.count; i++) { const f = sst(q.getY(i) / .07 + .15) * sst(1.25 - Math.abs(q.getX(i)) / .085); q.setXYZ(i, q.getX(i) * (1 - .02 * f), q.getY(i) * (1 - .075 * f), q.getZ(i)); } hb.geometry.computeVertexNormals(); } return g; }
+    const hb = add(k, new THREE.TorusGeometry(.1015, .0062, 12, 56), toon(AC), 1); hb.rotation.x = Math.PI / 2 - .10; hb.scale.set(.965, 1.05, 2.3); hb.position.set(0, .044, -.001); { const q = hb.geometry.attributes.position; for (let i = 0; i < q.count; i++) { const f = sst(q.getY(i) / .07 + .15) * sst(1.25 - Math.abs(q.getX(i)) / .085); q.setXYZ(i, q.getX(i) * (1 - .02 * f), q.getY(i) * (1 - .075 * f), q.getZ(i)); } hb.geometry.computeVertexNormals(); } g.std = [hb]; g.nat = santaHat(k, 1); return g; }
   const cp = new THREE.Group(); k.add(cp); cp.position.y = .036; cp.rotation.x = -.16; const dome = new THREE.SphereGeometry(.1165, 36, 18, 0, Math.PI * 2, 0, Math.PI * .5), dp = dome.attributes.position; for (let i = 0; i < dp.count; i++) dp.setXYZ(i, dp.getX(i) * .93, dp.getY(i) * .80, dp.getZ(i) * 1.03); dome.computeVertexNormals(); add(cp, dome, toon('#fff', { side: THREE.DoubleSide }), 1);
   const bd = add(cp, new THREE.TorusGeometry(.1130, .0075, 10, 44), toon(AC), 1); bd.rotation.x = Math.PI / 2; bd.scale.set(.94, 1.04, 1.5);
   add(cp, new THREE.SphereGeometry(.008, 10, 8), toon(AC), 1).position.y = .094;
   { const A = 28, B = 10, V = [], I = []; for (const lay of [0, 1]) for (let i = 0; i <= A; i++) for (let j = 0; j <= B; j++) { const a = mixn(-1.08, 1.08, i / A), r = j / B, ex = .066 * Math.pow(Math.cos(a * .92), .8), rx = .107 + ex * r * .55, rz = .115 + ex * r; V.push(Math.sin(a) * rx, -.002 - .010 * r * r - .022 * Math.pow(Math.sin(a), 2) * (.3 + r * .7) - lay * .006, Math.cos(a) * rz); }
     const q = (A + 1) * (B + 1); for (let i = 0; i < A; i++) for (let j = 0; j < B; j++) { const a = i * (B + 1) + j, b = a + 1, c = a + B + 1, d = c + 1; I.push(a, b, c, b, d, c, a + q, c + q, b + q, b + q, c + q, d + q); } for (let i = 0; i < A; i++) { const a = i * (B + 1) + B, c = a + B + 1; I.push(a, a + q, c, c, a + q, c + q); }
     const vg = new THREE.BufferGeometry(); vg.setAttribute('position', new THREE.Float32BufferAttribute(V, 3)); vg.setIndex(I); vg.computeVertexNormals(); add(cp, vg, toon(AC, { side: THREE.DoubleSide }), 1); }
-  return g;
+  g.std = [cp]; g.nat = santaHat(k, 0); return g;
 }
 function makeHand(par, grip, skin = COL.skin, sc = 1) {
   const g = new THREE.Group(); par.add(g); g.scale.setScalar(sc); const m = toon(skin), pl = add(g, new THREE.SphereGeometry(.034, 18, 14), m, 1); // eixo x: dedos
@@ -201,6 +206,8 @@ const ORG = '#FF8A3D';
 const KIT = {
   F: KF0, M: KM0,
   Fb: { ...KF0, acc: ORG, shirt: ORG, hem: '#D9661B', short: '#14365A', bare: 1, pad: 'F' }, Mb: { ...KM0, acc: ORG, hem: ORG, short: '#14365A', bare: 1, pad: 'M' },
+  Fbw: { ...KF0, acc: ORG, shirt: '#F8FAFC', hem: ORG, short: '#F3F6F9', bare: 1, pad: 'F' }, Mbw: { ...KM0, acc: ORG, hem: ORG, short: '#F3F6F9', bare: 1, pad: 'M' }, // de branco, para o réveillon (S.branco)
+  avo: { ...KM0, acc: ORG, hair: '#E3E8EC', beard: '#F2F4F6', shirt: '#4C9BD1', hem: '#2F7FB8', short: '#F2F5F8', bare: 1, pad: 'M', stripe: 0 }, neta: { ...KF0, acc: ORG, shirt: '#FFD166', hem: '#E2AA3A', short: '#14365A', bare: 1, pad: 'F', head: 1.42 }, // família (Natal)
   // adversários: mesmos avatares com outro uniforme
   Fx: { ...KF0, acc: '#FF6B6B', shirt: '#FF6B6B', hem: '#D84A4A', short: '#F2F5F8', shoe: '#FF6B6B' }, Mx: { ...KM0, acc: '#FF6B6B', shirt: '#33475B', hem: '#FF6B6B', short: '#1B2A3A', shoe: '#FF6B6B', stripe: 0 },
   Fy: { ...KF0, acc: '#36C2B4', shirt: '#36C2B4', hem: '#1F9A8E', short: '#F2F5F8', bare: 1, pad: 'M' }, My: { ...KM0, acc: '#36C2B4', shirt: '#36C2B4', hem: '#1F9A8E', short: '#F2F5F8', bare: 1, pad: 'M', stripe: 0 } };

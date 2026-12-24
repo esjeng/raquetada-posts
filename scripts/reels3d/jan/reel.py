@@ -17,12 +17,15 @@ def capsof(x,t0): # legendas em blocos curtos: quebra na pontuação ou em ~24 l
     for k,g in enumerate(G_): nx=G_[k+1][0][0] if k+1<len(G_) else None; e=g[-1][1]; C.append(dict(a=round(g[0][0]-.05,3),b=round(nx-.05 if nx and nx-e<.6 else e+.35,3),w=g))
     return C
 def build(n,only=None):
-    m=importlib.import_module("reels.r%02d"%n); X=Tex(n); sc=[]; caps=[]; vo=[]; wip=[]; t=0.; ev=[]
+    m=importlib.import_module("reels.r%02d"%n); X=Tex(n); X.tails=getattr(m,'TAIL',{}); sc=[]; caps=[]; vo=[]; wip=[]; t=0.; ev=[]
     for i in range(len(X.L)):
         L=X.D(i); S=m.scene(X,i,L); S=S if isinstance(S,list) else [S]; tot=sum(s.dur for s in S); assert abs(tot-L)<.02,(i,tot,L); vo.append((t+X.lead,X.v[i]["f"])); caps+=capsof(X.v[i],t+X.lead)
         if i and getattr(m,'WIPE',lambda i:True)(i): wip.append(round(t,3))
         sc+=S; t+=L
     cta=say(CTA); D=.35+cta["dur"]+1.55; e=endscene(X.sport,D,var=n); wip.append(round(t,3)); w=[a for a,b,c in cta["words"]]; e.k["end"]=dict(lines=m.END,cta=[.35+w[0],.35+w[1],.35+w[3]]); vo.append((t+.35,cta["f"])); caps+=capsof(cta,t+.35); [e.snd('pop',.35+w[q],.8) for q in(0,1,3)]; sc.append(e)
+    if getattr(m,'NATAL',0):
+        for q in sc: q.k['natal']=1
+    if getattr(m,'FIM_K',0): e.k.update(m.FIM_K)
     d=f"/home/claude/jan/r/{n:02d}"; T=pack(sc,d,dict(sport='tenis' if X.sport=='ten' else 'bt',caps=caps,wipes=wip,n=n)); t=0.
     for s in sc:
         for k,q,g in s.sfx: ev.append((k,t+q,g))
