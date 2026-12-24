@@ -1,0 +1,14 @@
+from stage import *
+END=["Bata na frente,","*sinta a diferença!*"]
+CAPA=dict(t=2.0,over="TÊNIS · TÉCNICA",titulo=["PONTO DE","*CONTATO*"],chip="bata na frente do corpo")
+F0,K0="jgacosta_Derecha",4
+def scene(X,i,L):
+    if i==0:
+        s=Scene(L,W=freeze(1.75,-.004,1.7)); _,m,B=drive(s,"M",F0,K0,(0,11.6),tgt=(-1.8,-9.6)); s.ball(B); contact(s,0,B.c); shot(s,[(0,-.1,0,150,6,5.6),(1.7,-.1,0,112,4,4.9),(L,-.1,0,96,4,4.6)],a=[0,0,11.6]); s.k['shade']=560; s.f('glow',a=np.round(B.c,3).tolist(),t0=X.w(0,'olhe'),t1=L,c=LIME,r=.17); return s.o('title',lines=["Bola sem força?","*Olhe o contato!*"],y=330,size=96)
+    if i==1: # contato atrasado: bola ao lado/atrás do quadril
+        s=Scene(L,W=freeze(1.35,-.045,2.7)); m=hit("F","mrios_Derecha",4,(0,11.6)); c=racketpt(m,"F",-.045); B=Ball('ten'); B.add(-1.35,V(c[0]+1.2,1.0,-10.5)); B.add(-.46,V(c[0]-.1,.04,c[2]-3.4),11.); B.add(-.045,c,9.8); B.fly(1.3,V(-3.4,.04,-3.0),9.8); s.act("F",m,face=lambda p:[.2,-.8*env01(p,-.3,.6),1]); s.ball(B); s.snd('pock',s.t(-.045),.8); shot(s,[(0,0,0,116,6,5.2),(1.3,0,0,98,4,4.8),(L,0,0,88,4,4.6)],a=[0,0,11.6]); s.o('tag',txt="Contato atrasado",bc=RED); s.f('glow',a=np.round(c,3).tolist(),t0=X.w(1,'lado')-.1,t1=L,c=RED,r=.16); s.f('wall',x=0,z=11.6-.02,w=1.9,h=1.9,ry=0,t0=X.w(1,'lado'),c=RED,op=.20); return s.o('mark',ok=0,x=860,y=470,t0=X.w(1,'braço'))
+    if i==2:
+        s=Scene(L,W=freeze(1.35,0,2.7)); _,m,B=drive(s,"F","mrios_Derecha",4,(0,11.6),tgt=(-2.2,-9.8)); s.ball(B); contact(s,0,B.c); shot(s,[(0,0,0,116,6,5.2),(1.3,0,0,98,4,4.8),(L,0,0,84,4,4.6)],a=[0,0,11.6]); s.o('tag',txt="Na frente do corpo",bc=LIME); s.f('glow',a=np.round(B.c,3).tolist(),t0=X.w(2,'frente'),t1=L,c=LIME,r=.16); s.f('arc',p=[[.30,.95-.004*q,11.95-q*.036] for q in range(30)],t0=X.w(2,'peso'),d=.7,c=LIME,r=.03); s.o('mark',ok=1,x=860,y=470,t0=X.w(2,'frente')+.2); return s.o('call',a=[.30,.86,11.1],txt="Peso para a bola",t0=X.w(2,'peso'),dx=60,dy=260)
+    if i==3:
+        s=Scene(L,W=through([(0,-1.75),(1.0,-1.25),(X.w(3,'vire')+.1,-.62),(X.w(3,'vire')+1.6,-.50),(L,-.32)])); _,m,B=drive(s,"M",F0,K0,(0,11.6),tgt=(-1.8,-9.6)); s.ball(B); s.act("Fx",hit("Fx","mrios_Derecha",3,(.6,-11.8),-1,off=1.35)); tact(s,[(0,1.6,2.3,17.6,.2,6.0,46),(X.w(3,'vire'),1.3,2.1,16.8,.1,7.2,46),(L,1.7,2.0,16.5,0,7.8,46)]); s.o('tag',txt="Prepare cedo"); s.f('spin',a='chest',t0=X.w(3,'vire'),t1=L,c=LIME,r=.46,a0=200,sw=-150,w=.020,dy=.10); return s.o('call',a='shoulderL',txt="Vire os ombros",t0=X.w(3,'ombros'),dx=-170,dy=-260)
+    s=Scene(L,W=slowat(1.05,.35,.12,.4)); _,m,B=drive(s,"M",F0,K0,(0,11.6),tgt=(-1.8,-9.8),T=.95); s.ball(B); contact(s,0,B.c,1.3); shot(s,[(0,.2,0,214,6,5.4),(1.0,.28,0,186,4,4.9),(L,.1,0,160,5,4.9)],a=[0,0,11.6]); s.k['shade']=540; return s.o('title',lines=["Chegou antes,","*bateu melhor!*"],y=330,size=96)

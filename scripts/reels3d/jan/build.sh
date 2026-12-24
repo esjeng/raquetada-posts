@@ -1,0 +1,1 @@
+cd /home/claude/jan && gcc -O3 -march=native -mprefer-vector-width=512 -ffast-math -fno-math-errno -Wall -Wno-unused -Wno-misleading-indentation -o toon toon.c -lm 2>&1 | grep -E "error|warning" | head

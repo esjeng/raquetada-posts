@@ -1,0 +1,2 @@
+// node load.js arquivo.js args... : avalia kit + módulos + arquivo no mesmo escopo
+const F_ = require('fs'), D_ = '/home/claude/jan/'; const src_ = ['k0.js', 'avatar.js', 'env.js', 'k1.js', 'scene.js', 'over.js', process.argv[2]].filter(f => F_.existsSync(D_ + f)).map(f => F_.readFileSync(D_ + f, 'utf8')).join('\n;\n').replace(/__dirname/g, "'/home/claude/jan'"); const argv = process.argv.slice(3); eval(src_);

@@ -1,0 +1,30 @@
+# Reels 3D com avatares e narração (@raquetada.br)
+
+Gerador dos reels de janeiro/2027: avatares "ela" e "ele", quadra ou areia, legendas em karaokê, música, efeitos e narração.
+
+## Pastas
+- `jan/`: montagem e desenho. `roteiro.py` (falas), `reels/rNN.py` (cenas de cada reel), `reel.py` (prévia e vídeo final), `posts.py` (legendas), `capas.py` (capa e story), `publica.py` (leva para a agenda com `aprovado: false`).
+- `voz/`: narração. Voz 4 = Supertonic 3, voz M1 (`sid=5`), velocidade base 1,08.
+- `r3d/`: leitura dos movimentos capturados (`bvh.py`, `mot4.py`).
+- `mg.py` (música e efeitos) está em `scripts/motion/`.
+
+Os caminhos são absolutos: `jan/` → `/home/claude/jan`, `voz/` → `/home/claude/voz`, `r3d/` → `/home/claude/r3d`, `mg.py` → `/home/claude/work/mg.py`.
+
+## O que baixar
+- Golpes: https://github.com/jdpulgarin/Tennis-MoCap (CC BY-SA 3.0, crédito no fim de cada reel) em `r3d/tmc/repo`, commit 9af88bb.
+- Movimentos gerais: CMU Graphics Lab Motion Capture Database (os usados estão em `r3d/bvh`).
+- Voz: `sherpa-onnx-supertonic-3-tts-int8-2026-05-11` (releases `tts-models` do k2-fsa/sherpa-onnx) em `voz/d_st3`.
+- Tempo das palavras: `sherpa-onnx-nemo-stt_pt_fastconformer_hybrid_large_pc-int8` (releases `asr-models`) em `voz/d_ali` e `vits-piper-pt_BR-cadu-medium` em `voz/d_vits-piper-pt_BR-cadu-medium`.
+- Conferência: `sherpa-onnx-whisper-small` em `/home/claude/tts`.
+- `pip install sherpa-onnx onnxruntime onnx soundfile scipy phonemizer espeakng-loader opencv-python pillow playwright`; em `jan/`, `npm install`; `bash build.sh`; `gcc -O3 -march=native -ffast-math -shared -fPIC -o dtw.so dtw.c -lm` em `voz/`.
+
+## Fazer um reel
+1. Escrever as falas em `jan/roteiro.py` e as cenas em `jan/reels/rNN.py`.
+2. Narração: `python3 gera.py 0 1 6 NN.0 NN.1 …` → `medir2.py 0 1 NN.0 …` → `monta4.py NN.0 …` → `confere.py 0 1`.
+3. Prévia em folha: `python3 reel.py NN f 1.1`. Vídeo final: `python3 reel.py NN r`.
+4. `capas.py NN`, `asr.py NN` e `publica.py NN`.
+
+## Pronúncia (em `voz/fala4.py`)
+- `EN`: termos em inglês escritos como o brasileiro fala (smash → isméchi, backhand → béqui réndi).
+- `FIX`: vogal aberta ou fechada forçada com acento (olho → ôlho, gelo → gêlo, mede → méde), depois de medir os formantes com `vogais.py`.
+- "para" vira "pra" só na fala; a legenda mantém "para".

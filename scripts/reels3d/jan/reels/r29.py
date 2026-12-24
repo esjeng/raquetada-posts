@@ -1,0 +1,13 @@
+from stage import *
+END=["Respire, simplifique,","*bola dentro!*"]
+CAPA=dict(t=1.7,over="TÊNIS · MENTAL",titulo=["PONTO","*IMPORTANTE*"],chip="3 passos contra a pressão")
+def scene(X,i,L):
+    if i==0:
+        s=Scene(L); s.act("M",wait("M","jpcardona_Derecha",(0,11.8),amp=.05,per=1.1),face=lambda p:[.0,-.55,1.05]); s.orbit([(0,0,1.28,0,196,3,5.0,42),(L,0,1.42,0,176,2,3.3,42)],a=[0,0,11.8]); s.k['shade']=560; [s.snd('heart',.25+q*.95,1.) for q in range(int(L/.95))]; return s.o('title',lines=["Ponto importante:","*a mão treme?*"],y=330,size=96)
+    if i==1:
+        s=Scene(L); s.act("F",wait("F","mrios_Derecha",(0,11.8),amp=.10,per=3.4),post=lambda p,o:lean(o,[-.045*np.sin(2*PI*p/3.0),0,0],1.),face=lambda p:[.12*max(0,np.sin(2*PI*p/3.0)),.15,.9]); shot(s,[(0,.3,0,186,5,5.4),(L,.3,0,172,5,5.0)],a=[0,0,11.8]); s.f('glow',a='chest',t0=X.w(1,'respire'),t1=X.w(1,'respire')+1.6,c=CYA,r=.20); s.o('tag',txt="Respire",n=1); return s.o('timer',x=868,y=480,r=128,n=25,d=L-1.4,t0=X.w(1,'25')-.35,sub="segundos")
+    if i==2:
+        s=Scene(L,W=slowat(1.25,.55,.10,2.4)); _,m,B=drive(s,"M","jpcardona_Derecha",3,(1.0,11.8),tgt=(-2.8,-9.4),T=1.45,g=11.5,clr=1.0,yaw=8); s.ball(B); contact(s,0,B.c); bnc(s,B.T,B.E[3][1],r=.9); s.act("Fx",wait("Fx","mrios_Derecha",(-1.2,-12.2),side=-1),look=lambda p:(B(p),.7)); tac(s,[(0,2.9,3.9,19.8,.7,48),(L,2.0,5.0,20.2,0,48)],11.8); trail(s,B,0,B.T,s.t(0)+.05,1.0,LIME,r=.040); s.f('zone',x=-2.8,z=-9.2,w=2.4,d=3.6,c=LIME,t0=.3,hit=s.t(B.T)); s.o('tag',txt="Golpe seguro",n=2); s.o('call',a=[-.9,2.0,0],txt="Alto",t0=X.w(2,'alto'),dx=230,dy=-60); return s.o('call',a=[-2.8,.05,-9.2],txt="Cruzado",t0=X.w(2,'cruzado'),dx=-190,dy=130)
+    if i==3:
+        s=Scene(L,W=slowat(1.70,.42,.10,1.4)); _,m,B=servo(s,"F","lvargas_Servicio_21seg",1,(.7,11.85),tgt=(-2.0,-5.2),T=.66,g=13.,clr=.35); s.ball(B); contact(s,0,B.c); b=B.B0; T1=b.E[2][0]; bnc(s,T1,b.E[2][1],r=.9); s.act("Mx",wait("Mx","jpcardona_Derecha",(-2.6,-12.4),side=-1),look=lambda p:(B(p),.7)); tac(s,[(0,2.4,3.8,19.6,0,47),(L,1.8,4.6,20.0,-.4,46)],11.85); s.f('zone',x=-2.05,z=-3.9,w=4.0,d=4.8,c=LIME,t0=.3,hit=s.t(T1)); trail(s,b,0,T1,s.t(0)+.05,.7,LIME,r=.036); s.o('tag',txt="1º saque dentro",n=3); return s.o('call',a=[-2.05,.05,-4.4],txt="Alvo grande",t0=X.w(3,'menos')-.2,dx=300,dy=-90)
+    s=Scene(L,W=slowat(1.25,.34,.10,.5)); _,m,B=drive(s,"M","jarua_Reves",4,(0,11.7),tgt=(1.4,-9.6),T=1.1); s.ball(B); contact(s,0,B.c,1.2); shot(s,[(0,-.15,0,152,6,5.4),(1.2,-.25,0,182,4,5.0),(L,-.1,0,208,5,5.0)],a=[0,0,11.7]); s.k['shade']=560; return s.o('title',lines=["Bola dentro","*ganha ponto!*"],y=330,size=104)

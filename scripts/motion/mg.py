@@ -32,7 +32,7 @@ def prepare(spec):
 
 def html(spec):
     s = dict(spec); s["logo"] = b64(f"{ASSETS}/logo-small.png"); s["logoBig"] = b64(f"{ASSETS}/logo-big-name.png")
-    eng = open(os.path.join(HERE, "mg_engine.js")).read()
+    eng = open(os.path.join(HERE, spec.get("engine", "mg_engine.js"))).read()
     warm = "".join(f'<span style="font:{w} 20px M">Aa ÇÃÉ</span>' for w in (500, 600, 700, 800, 900))
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{fontcss()}
 *{{margin:0;padding:0;box-sizing:border-box}} html,body{{width:1080px;height:1920px;overflow:hidden;background:#0B2D49;color:#F4F6F8;font-family:M;-webkit-font-smoothing:antialiased}}
@@ -138,6 +138,8 @@ def soundtrack(spec, path):
     mus = music(total, spec.get("bpm", 116), "praia" if spec["sport"] == "bt" else "tenis", spec.get("seed", 1))
     fx = np.zeros_like(mus)
     for c in spec["cuts"]: _add(fx, sfx_whoosh(rs), c - .3)
+    for t0, kind in spec.get("sfx", []):
+        _add(fx, {"whoosh": lambda: sfx_whoosh(rs), "pop": sfx_pop, "pock": sfx_pock, "bounce": sfx_bounce, "boom": lambda: sfx_boom(rs) * .5}[kind](), t0)
     for sc in spec["scenes"]:
         s0 = sc["start"]
         if sc["type"] == "hook": _add(fx, sfx_whoosh(rs, .7), s0 + .12); _add(fx, sfx_pop(), s0 + 1.25)

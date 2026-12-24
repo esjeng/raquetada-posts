@@ -1,0 +1,3 @@
+#!/bin/bash
+# folhas de prévia: folhas.sh n1 n2 ...
+cd /home/claude/jan; for n in "$@"; do SC=.17 CO=12 python3 -W ignore reel.py $n f 1.05 > r/f$(printf %02d $n).log 2>&1 || echo "ERRO $n"; done
