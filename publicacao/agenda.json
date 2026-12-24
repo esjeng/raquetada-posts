@@ -2639,19 +2639,20 @@
    "quando": "2026-12-24T18:00:00-03:00",
    "tipo": "reels",
    "descricao": "Feliz Natal",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "sha": "c1b80df8fedb82ba0202a16e87c37a07377a79aa",
    "pasta": "semana-8/3b-qui-24-feliz-natal-tenis",
    "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
-   "capa": "capa-reel.jpg"
+   "capa": "capa-reel.jpg",
+   "ia": true
   },
   {
    "id": "2026-12-24-3b-qui-24-feliz-natal-tenis-story",
    "quando": "2026-12-24T18:00:00-03:00",
    "tipo": "story",
    "descricao": "Story: Feliz Natal",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
+   "sha": "c1b80df8fedb82ba0202a16e87c37a07377a79aa",
    "pasta": "semana-8/3b-qui-24-feliz-natal-tenis",
    "aprovado": true,
    "imagem": "story.jpg"
