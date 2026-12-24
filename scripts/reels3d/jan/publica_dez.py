@@ -11,9 +11,9 @@ if md=="midia":
         for f in("capa-reel.jpg","story.jpg","caption.txt","legenda.txt","meta.txt"): shutil.copy(f"/home/claude/jan/pac/{n}/{f}",d+"/"+f)
     g("add","--",*P); g("commit","-m",f"Dezembro ({dias}): reels refeitos com avatares e narração, capas e stories"+ATR); g("push","github","HEAD:main"); sha=g("rev-parse","HEAD"); S.update({str(n):sha for n in N}); json.dump(S,open(SH,"w")); print("mídia ok",sha)
 else:
-    A=json.load(open("publicacao/agenda.json")); k=0
+    A=json.load(open("publicacao/agenda.json")); k=0; PS={n:info(n)["pasta"] for n in N}
     for x in A["itens"]:
         for n in N:
-            if x["pasta"]==info(n)["pasta"]: x["sha"]=S[str(n)]; x["aprovado"]=True; k+=1
-            if x["pasta"]==info(n)["pasta"] and x["tipo"]=="reels": x["ia"]=True
+            if x["pasta"]==PS[n]: x["sha"]=S[str(n)]; x["aprovado"]=True; k+=1
+            if x["pasta"]==PS[n] and x["tipo"]=="reels": x["ia"]=True
     json.dump(A,open("publicacao/agenda.json","w"),ensure_ascii=False,indent=1); g("add","publicacao/agenda.json"); g("commit","-m",f"Agenda: reels de {dias} com avatares e narração (aprovados)"+ATR); g("push","github","HEAD:main"); print("agenda ok",k,"itens",g("rev-parse","--short","HEAD"))
