@@ -5,7 +5,10 @@ import mg_font
 DY={3:190,19:170,8:130,5:150,7:150,17:90,1:60}; OUT="/home/claude/jan/pac"; A="/home/claude/raquetada-posts/scripts/assets"; NV="#0B2D49"
 b64=lambda f,m: f"data:image/{m};base64,"+base64.b64encode(open(f,"rb").read()).decode()
 def bg(n,t):
-    raw=f"/tmp/c_{n:02d}.raw"; subprocess.run(["nice","-n","5","node","load.js","film.js","c",f"/home/claude/jan/r/{n:02d}",raw,str(t)],check=True,cwd="/home/claude/jan"); d=np.fromfile(raw,np.uint8); os.remove(raw); N=1080*1920
+    m=importlib.import_module("reels.r%02d"%n); d=f"/home/claude/jan/r/{n:02d}"
+    if hasattr(m,"cena_capa"): # enquadramento próprio da capa
+        from stage import pack; d+="c"; q=m.cena_capa(); pack([q],d,dict(sport="tenis" if info(n)["sp"]=="tenis" else "bt",caps=[],wipes=[],n=n)); t=m.CAPA["t"]
+    raw=f"/tmp/c_{n:02d}.raw"; subprocess.run(["nice","-n","5","node","load.js","film.js","c",d,raw,str(t)],check=True,cwd="/home/claude/jan"); d=np.fromfile(raw,np.uint8); os.remove(raw); N=1080*1920
     if d.size==N*3: im=d.reshape(1920,1080,3)[:,:,::-1]
     elif d.size==N*3//2: im=cv2.cvtColor(d.reshape(1920*3//2,1080),cv2.COLOR_YUV2BGR_I420)
     else: raise SystemExit(d.size)

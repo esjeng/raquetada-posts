@@ -1,9 +1,9 @@
 # Reels 3D com avatares e narração (@raquetada.br)
 
-Gerador dos reels de 24 a 31/12/2026 (números 124 a 131) e de janeiro/2027 (1 a 31): avatares "ela" e "ele", quadra ou areia, legendas em karaokê, música, efeitos e narração.
+Gerador dos reels de 24 a 31/12/2026 (18h: números 124 a 131; 12h, guias: 226 a 231) e de janeiro/2027 (1 a 31): avatares "ela" e "ele", quadra ou areia, legendas em karaokê, música, efeitos e narração.
 
 ## Pastas
-- `jan/`: montagem e desenho. `roteiro.py` (falas), `reels/rNN.py` (cenas de cada reel), `reel.py` (prévia e vídeo final), `posts.py` (legendas), `capas.py` (capa e story), `publica.py` (leva para a agenda com `aprovado: false`), `publica_dez.py` (troca a mídia de posts que já estão na agenda: `midia` antes da aprovação, `agenda` depois do "aprovado").
+- `jan/`: montagem e desenho. `roteiro.py` (falas), `reels/rNN.py` (cenas de cada reel), `reel.py` (prévia e vídeo final), `posts.py` (legendas), `capas.py` (capa e story), `publica.py` (leva para a agenda com `aprovado: false`), `publica_guia.py` (guias das 12h: `midia` antes da aprovação, `agenda` depois do "aprovado", no lugar do carrossel do dia), `publica_dez.py` (troca a mídia de posts que já estão na agenda: `midia` antes da aprovação, `agenda` depois do "aprovado").
 - `voz/`: narração. Voz 4 = Supertonic 3, voz M1 (`sid=5`), velocidade base 1,08.
 - `r3d/`: leitura dos movimentos capturados (`bvh.py`, `mot4.py`).
 - `mg.py` (música e efeitos) está em `scripts/motion/`.
@@ -34,3 +34,10 @@ Os caminhos são absolutos: `jan/` → `/home/claude/jan`, `voz/` → `/home/cla
 - Réveillon: `s.k['branco']=1` (roupa branca), `s.k['sky']='noite'` (praia à noite) e efeito `fire` (fogos).
 - Família: em `s.act(..., kt='avo' ou 'neta', esc=[escala, x, z])`.
 - Taças: efeito `taca`. Rede que abaixa: `netdrop`.
+
+## Guias "Cada X, um Y" (226 a 231)
+Formato do reel mais visto do perfil ("Cada quadra, um solado"): pergunta, três casos (avatar em ação e objeto grande com os dois avatares atrás), dica final e tabela "Salve este guia".
+- `jan/guia.py`: `resumo` (tabela final), `plateia` (os dois atrás do objeto).
+- `jan/guia.js`, objetos: `bola` (aberta ao meio, feltro, terra, desgaste), `quica`, `monte`, `calcado` (meia, sapatilha, tênis), `conchas`, `calor`, `chove` (areia), `corda` (poli, multi, tripa), `cama` (cordas que afundam), `raq` (raquetes de vidro, mista e carbono, com face que cede), `oculos` (lente que tinge o fundo), `oc` (óculos nos avatares), `refletor`, `raios` (UV). Quadros: `tabela`, `regra`, `libras`.
+- Céu da praia: `s.k['sky']='dia'`, `'nublado'` ou `'noite'`.
+- Capa com enquadramento próprio: função `cena_capa()` no arquivo do reel.

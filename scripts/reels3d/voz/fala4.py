@@ -1,7 +1,7 @@
 # texto mostrado -> texto falado, palavra por palavra (voz 4)
 import sys,re; sys.path[:0]=["/home/claude/voz","/home/claude/jan"]
 from roteiro import R,CTA
-EN={"smash":"isméchi","forehand":"fór réndi","forehands":"fór réndis","backhand":"béqui réndi","slice":"islaici","topspin":"tópispin","kick":"quíqui","lob":"lóbi","beach":"bítchi","tennis":"tênis","slam":"islém","grand":"grénd","australian":"ostrêilian","open":"ôupen","qualifying":"cualifáin","melbourne":"mélborn","game":"guêimi","t":"tê"}
+EN={"smash":"isméchi","forehand":"fór réndi","forehands":"fór réndis","backhand":"béqui réndi","slice":"islaici","topspin":"tópispin","kick":"quíqui","lob":"lóbi","beach":"bítchi","tennis":"tênis","slam":"islém","grand":"grénd","australian":"ostrêilian","open":"ôupen","qualifying":"cualifáin","melbourne":"mélborn","game":"guêimi","t":"tê","duty":"dúri"}
 FIX={"mede":"méde","pede":"péde","raquete":"raquéte","aperto":"apêrto","desça":"dêsça","gelo":"gêlo","olho":"ôlho","devolva":"devôlva","escolha":"escôlha","desce":"désce","more":"móre","conseguem":"conséguem"}   # vogal aberta/fechada forçada com acento (medido em t_fix.py)
 B=re.compile(r"^(\W*)([\wÀ-ÿ-]+)(\W*)$")
 def som(w):
