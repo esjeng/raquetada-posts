@@ -20,10 +20,13 @@ def f0(a,sr):
         if c[k]>.45*c[0]: o.append(r/k)
     o=np.array(o); return (round(float(np.median(o))),round(float(np.std(12*np.log2(o/np.median(o)))),2)) if len(o) else (0,0)
 # Piper direto no onnxruntime, com fonemas próprios e duração por fonema
+def _dir(nome):
+    if nome=="faber": return "/home/claude/tts/vits-piper-pt_BR-faber-medium/","pt_BR-faber-medium.onnx"
+    q="high" if nome in("miro","dii") else "medium"; return V+f"d_vits-piper-pt_BR-{nome}-{q}/",f"pt_BR-{nome}-{q}.onnx"
 def _pp(nome):
     k="ort_"+nome
     if k not in _c:
-        d=(V+f"d_vits-piper-pt_BR-{nome}-medium/") if nome!="faber" else "/home/claude/tts/vits-piper-pt_BR-faber-medium/"; f=d+f"pt_BR-{nome}-medium.onnx"; g=V+f"{nome}_dur.onnx"
+        d,f=_dir(nome); f=d+f; g=V+f"{nome}_dur.onnx"
         if not os.path.exists(g):
             import onnx; m=onnx.load(f); c=[n for n in m.graph.node if n.op_type=="Ceil"]; assert c; vi=onnx.helper.make_tensor_value_info(c[0].output[0],onnx.TensorProto.FLOAT,None); m.graph.output.append(vi); onnx.save(m,g)
         o=ort.SessionOptions(); o.intra_op_num_threads=1; _c[k]=(ort.InferenceSession(g,o),json.load(open(f+".json")))

@@ -41,3 +41,10 @@ Formato do reel mais visto do perfil ("Cada quadra, um solado"): pergunta, três
 - `jan/guia.js`, objetos: `bola` (aberta ao meio, feltro, terra, desgaste), `quica`, `monte`, `calcado` (meia, sapatilha, tênis), `conchas`, `calor`, `chove` (areia), `corda` (poli, multi, tripa), `cama` (cordas que afundam), `raq` (raquetes de vidro, mista e carbono, com face que cede), `oculos` (lente que tinge o fundo), `oc` (óculos nos avatares), `refletor`, `raios` (UV). Quadros: `tabela`, `regra`, `libras`.
 - Céu da praia: `s.k['sky']='dia'`, `'nublado'` ou `'noite'`.
 - Capa com enquadramento próprio: função `cena_capa()` no arquivo do reel.
+
+## Voz em uso (desde 26/12/2026)
+A narração é a mesma do reel "Cada quadra, um solado" (23/12): Kokoro-82M v1.0, voz `pm_alex`, licença Apache 2.0, português do Brasil pelo espeak `pt-br`, velocidade 1,0, sem efeitos.
+- `jan/VOZ.txt` escolhe a voz (`alex`); `voz/narra.py alex [n.i ...]` grava as falas em `jan/voz_alex/` com o tempo de cada palavra (durações do próprio modelo, saída `/Clip_output_0` acrescentada em `model_dur.onnx`).
+- Palavras em inglês e vogais que o espeak erra ficam no dicionário `EA` de `voz/narra.py`.
+- A voz 4 (Supertonic) fica como opção antiga. A voz Miro não pode ser usada: a licença proíbe uso comercial.
+- `jan/publica_voz.py n ...` troca só o vídeo de reels já aprovados e aponta a agenda para a nova versão; `jan/verifica.py n ...` confere se a agenda aponta para o vídeo final.
