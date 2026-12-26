@@ -2708,29 +2708,25 @@
    "imagem": "story.jpg"
   },
   {
-   "id": "2026-12-26-5-sab-26-retrospectiva-finais-tenis",
+   "id": "2026-12-26-5c-sab-26-cada-quadra-uma-bola-tenis",
    "quando": "2026-12-26T12:00:00-03:00",
-   "tipo": "carrossel",
-   "descricao": "Retrospectiva 2026: as finais do ano",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
-   "pasta": "semana-8/5-sab-26-retrospectiva-finais-tenis",
+   "tipo": "reels",
+   "descricao": "Cada quadra, uma bola",
+   "sha": "073612fc7124546362066c85efea4a6ea3025170",
+   "pasta": "semana-8/5c-sab-26-cada-quadra-uma-bola-tenis",
    "aprovado": true,
    "legenda": "caption.txt",
-   "imagens": [
-    "slide-01.jpg",
-    "slide-02.jpg",
-    "slide-03.jpg",
-    "slide-04.jpg",
-    "slide-05.jpg"
-   ]
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg",
+   "ia": true
   },
   {
-   "id": "2026-12-26-5-sab-26-retrospectiva-finais-tenis-story",
+   "id": "2026-12-26-5c-sab-26-cada-quadra-uma-bola-tenis-story",
    "quando": "2026-12-26T12:00:00-03:00",
    "tipo": "story",
-   "descricao": "Story: Retrospectiva 2026: as finais do ano",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
-   "pasta": "semana-8/5-sab-26-retrospectiva-finais-tenis",
+   "descricao": "Story: Cada quadra, uma bola",
+   "sha": "073612fc7124546362066c85efea4a6ea3025170",
+   "pasta": "semana-8/5c-sab-26-cada-quadra-uma-bola-tenis",
    "aprovado": true,
    "imagem": "story.jpg"
   },
@@ -2758,29 +2754,25 @@
    "imagem": "story.jpg"
   },
   {
-   "id": "2026-12-27-6-dom-27-dicas-do-ano-bt",
+   "id": "2026-12-27-6c-dom-27-cada-areia-um-pe-bt",
    "quando": "2026-12-27T12:00:00-03:00",
-   "tipo": "carrossel",
-   "descricao": "As 6 dicas de beach tennis do ano",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
-   "pasta": "semana-8/6-dom-27-dicas-do-ano-bt",
+   "tipo": "reels",
+   "descricao": "Cada areia, um pé",
+   "sha": "cf498ecfc2066d15ac84847bdc651b8a887f3591",
+   "pasta": "semana-8/6c-dom-27-cada-areia-um-pe-bt",
    "aprovado": true,
    "legenda": "caption.txt",
-   "imagens": [
-    "slide-01.jpg",
-    "slide-02.jpg",
-    "slide-03.jpg",
-    "slide-04.jpg",
-    "slide-05.jpg"
-   ]
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg",
+   "ia": true
   },
   {
-   "id": "2026-12-27-6-dom-27-dicas-do-ano-bt-story",
+   "id": "2026-12-27-6c-dom-27-cada-areia-um-pe-bt-story",
    "quando": "2026-12-27T12:00:00-03:00",
    "tipo": "story",
-   "descricao": "Story: As 6 dicas de beach tennis do ano",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
-   "pasta": "semana-8/6-dom-27-dicas-do-ano-bt",
+   "descricao": "Story: Cada areia, um pé",
+   "sha": "cf498ecfc2066d15ac84847bdc651b8a887f3591",
+   "pasta": "semana-8/6c-dom-27-cada-areia-um-pe-bt",
    "aprovado": true,
    "imagem": "story.jpg"
   },
@@ -2808,29 +2800,25 @@
    "imagem": "story.jpg"
   },
   {
-   "id": "2026-12-28-7-seg-28-metas-2027-tenis",
+   "id": "2026-12-28-7c-seg-28-cada-corda-um-jogo-tenis",
    "quando": "2026-12-28T12:00:00-03:00",
-   "tipo": "carrossel",
-   "descricao": "Metas 2027 para o seu tênis",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
-   "pasta": "semana-8/7-seg-28-metas-2027-tenis",
+   "tipo": "reels",
+   "descricao": "Cada corda, um jogo",
+   "sha": "cf498ecfc2066d15ac84847bdc651b8a887f3591",
+   "pasta": "semana-8/7c-seg-28-cada-corda-um-jogo-tenis",
    "aprovado": true,
    "legenda": "caption.txt",
-   "imagens": [
-    "slide-01.jpg",
-    "slide-02.jpg",
-    "slide-03.jpg",
-    "slide-04.jpg",
-    "slide-05.jpg"
-   ]
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg",
+   "ia": true
   },
   {
-   "id": "2026-12-28-7-seg-28-metas-2027-tenis-story",
+   "id": "2026-12-28-7c-seg-28-cada-corda-um-jogo-tenis-story",
    "quando": "2026-12-28T12:00:00-03:00",
    "tipo": "story",
-   "descricao": "Story: Metas 2027 para o seu tênis",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
-   "pasta": "semana-8/7-seg-28-metas-2027-tenis",
+   "descricao": "Story: Cada corda, um jogo",
+   "sha": "cf498ecfc2066d15ac84847bdc651b8a887f3591",
+   "pasta": "semana-8/7c-seg-28-cada-corda-um-jogo-tenis",
    "aprovado": true,
    "imagem": "story.jpg"
   },
@@ -2858,29 +2846,25 @@
    "imagem": "story.jpg"
   },
   {
-   "id": "2026-12-29-1-ter-29-metas-2027-bt",
+   "id": "2026-12-29-1c-ter-29-cada-nivel-uma-raquete-bt",
    "quando": "2026-12-29T12:00:00-03:00",
-   "tipo": "carrossel",
-   "descricao": "Metas 2027 para o seu beach tennis",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
-   "pasta": "semana-9/1-ter-29-metas-2027-bt",
+   "tipo": "reels",
+   "descricao": "Cada nível, uma raquete",
+   "sha": "cf498ecfc2066d15ac84847bdc651b8a887f3591",
+   "pasta": "semana-9/1c-ter-29-cada-nivel-uma-raquete-bt",
    "aprovado": true,
    "legenda": "caption.txt",
-   "imagens": [
-    "slide-01.jpg",
-    "slide-02.jpg",
-    "slide-03.jpg",
-    "slide-04.jpg",
-    "slide-05.jpg"
-   ]
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg",
+   "ia": true
   },
   {
-   "id": "2026-12-29-1-ter-29-metas-2027-bt-story",
+   "id": "2026-12-29-1c-ter-29-cada-nivel-uma-raquete-bt-story",
    "quando": "2026-12-29T12:00:00-03:00",
    "tipo": "story",
-   "descricao": "Story: Metas 2027 para o seu beach tennis",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
-   "pasta": "semana-9/1-ter-29-metas-2027-bt",
+   "descricao": "Story: Cada nível, uma raquete",
+   "sha": "cf498ecfc2066d15ac84847bdc651b8a887f3591",
+   "pasta": "semana-9/1c-ter-29-cada-nivel-uma-raquete-bt",
    "aprovado": true,
    "imagem": "story.jpg"
   },
@@ -2908,29 +2892,25 @@
    "imagem": "story.jpg"
   },
   {
-   "id": "2026-12-30-2-qua-30-2026-em-numeros-tenis",
+   "id": "2026-12-30-2c-qua-30-cada-tensao-um-efeito-tenis",
    "quando": "2026-12-30T12:00:00-03:00",
-   "tipo": "carrossel",
-   "descricao": "2026 em números",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
-   "pasta": "semana-9/2-qua-30-2026-em-numeros-tenis",
+   "tipo": "reels",
+   "descricao": "Cada tensão, um efeito",
+   "sha": "cf498ecfc2066d15ac84847bdc651b8a887f3591",
+   "pasta": "semana-9/2c-qua-30-cada-tensao-um-efeito-tenis",
    "aprovado": true,
    "legenda": "caption.txt",
-   "imagens": [
-    "slide-01.jpg",
-    "slide-02.jpg",
-    "slide-03.jpg",
-    "slide-04.jpg",
-    "slide-05.jpg"
-   ]
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg",
+   "ia": true
   },
   {
-   "id": "2026-12-30-2-qua-30-2026-em-numeros-tenis-story",
+   "id": "2026-12-30-2c-qua-30-cada-tensao-um-efeito-tenis-story",
    "quando": "2026-12-30T12:00:00-03:00",
    "tipo": "story",
-   "descricao": "Story: 2026 em números",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
-   "pasta": "semana-9/2-qua-30-2026-em-numeros-tenis",
+   "descricao": "Story: Cada tensão, um efeito",
+   "sha": "cf498ecfc2066d15ac84847bdc651b8a887f3591",
+   "pasta": "semana-9/2c-qua-30-cada-tensao-um-efeito-tenis",
    "aprovado": true,
    "imagem": "story.jpg"
   },
@@ -2958,29 +2938,25 @@
    "imagem": "story.jpg"
   },
   {
-   "id": "2026-12-31-3-qui-31-resolucoes-2027-bt",
+   "id": "2026-12-31-3c-qui-31-cada-luz-uma-lente-bt",
    "quando": "2026-12-31T12:00:00-03:00",
-   "tipo": "carrossel",
-   "descricao": "5 resoluções para 2027",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
-   "pasta": "semana-9/3-qui-31-resolucoes-2027-bt",
+   "tipo": "reels",
+   "descricao": "Cada luz, uma lente",
+   "sha": "cf498ecfc2066d15ac84847bdc651b8a887f3591",
+   "pasta": "semana-9/3c-qui-31-cada-luz-uma-lente-bt",
    "aprovado": true,
    "legenda": "caption.txt",
-   "imagens": [
-    "slide-01.jpg",
-    "slide-02.jpg",
-    "slide-03.jpg",
-    "slide-04.jpg",
-    "slide-05.jpg"
-   ]
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg",
+   "ia": true
   },
   {
-   "id": "2026-12-31-3-qui-31-resolucoes-2027-bt-story",
+   "id": "2026-12-31-3c-qui-31-cada-luz-uma-lente-bt-story",
    "quando": "2026-12-31T12:00:00-03:00",
    "tipo": "story",
-   "descricao": "Story: 5 resoluções para 2027",
-   "sha": "536f79e7312d7c2db21f3814b68e16d77b4468e3",
-   "pasta": "semana-9/3-qui-31-resolucoes-2027-bt",
+   "descricao": "Story: Cada luz, uma lente",
+   "sha": "cf498ecfc2066d15ac84847bdc651b8a887f3591",
+   "pasta": "semana-9/3c-qui-31-cada-luz-uma-lente-bt",
    "aprovado": true,
    "imagem": "story.jpg"
   },
