@@ -1,6 +1,6 @@
 # Reels 3D com avatares e narração (@raquetada.br)
 
-Gerador dos reels de 24 a 31/12/2026 (18h: números 124 a 131; 12h, guias: 226 a 231) e de janeiro/2027 (1 a 31): avatares "ela" e "ele", quadra ou areia, legendas em karaokê, música, efeitos e narração.
+Gerador dos reels de 24 a 31/12/2026 (18h: números 124 a 131; 12h, guias: 226 a 231) e de janeiro/2027 (18h: 1 a 31; 12h, guias em 8 dias: 300 + dia): avatares "ela" e "ele", quadra ou areia, legendas em karaokê, música, efeitos e narração.
 
 ## Pastas
 - `jan/`: montagem e desenho. `roteiro.py` (falas), `reels/rNN.py` (cenas de cada reel), `reel.py` (prévia e vídeo final), `posts.py` (legendas), `capas.py` (capa e story), `publica.py` (leva para a agenda com `aprovado: false`), `publica_guia.py` (guias das 12h: `midia` antes da aprovação, `agenda` depois do "aprovado", no lugar do carrossel do dia), `publica_dez.py` (troca a mídia de posts que já estão na agenda: `midia` antes da aprovação, `agenda` depois do "aprovado").
@@ -45,6 +45,14 @@ Formato do reel mais visto do perfil ("Cada quadra, um solado"): pergunta, três
 ## Voz em uso (desde 26/12/2026)
 A narração é a mesma do reel "Cada quadra, um solado" (23/12): Kokoro-82M v1.0, voz `pm_alex`, licença Apache 2.0, português do Brasil pelo espeak `pt-br`, velocidade 1,0, sem efeitos.
 - `jan/VOZ.txt` escolhe a voz (`alex`); `voz/narra.py alex [n.i ...]` grava as falas em `jan/voz_alex/` com o tempo de cada palavra (durações do próprio modelo, saída `/Clip_output_0` acrescentada em `model_dur.onnx`).
-- Palavras em inglês e vogais que o espeak erra ficam no dicionário `EA` de `voz/narra.py`.
+- Palavras em inglês e vogais que o espeak erra ficam no dicionário `EA` de `voz/narra.py`; quando a grafia não resolve, `FONE` troca o fonema direto (Slams, Wimbledon). Conferir com `asr.py`.
 - A voz 4 (Supertonic) fica como opção antiga. A voz Miro não pode ser usada: a licença proíbe uso comercial.
 - `jan/publica_voz.py n ...` troca só o vídeo de reels já aprovados e aponta a agenda para a nova versão; `jan/verifica.py n ...` confere se a agenda aponta para o vídeo final.
+
+## Guias de janeiro (305, 310, 313, 316, 319, 322, 325 e 330)
+Mesmo formato dos guias de dezembro, às 12h, em 8 dias (5, 10, 13, 16, 19, 22, 25 e 30/01). O reel das 18h desses dias continua. `publica_jan.py midia n ...` sobe os arquivos, `agenda n ...` põe às 12h com `aprovado: false` e `aprova n ...` libera depois do "aprovado".
+- `jan/guia2.js`, objetos: `balanca` (raquete na balança, visor), `rqt` (raquete de tênis grande; `T` = batidas, `A` = quanto torce, `nua` = cordas somem), `podio`, `cabo` (cabo gigante, fita `seco`, `ader`, `acol`, `velho` ou `base`; `e` = [início, duração] do enrolar), `mao` (mão que segura o cabo), `suor`, `respinga`, `pinga`, `onda`, `desliza`, `biruta`, `vento`, `cheve` (setas no chão), `bloco` (piso em corte: `dura`, `saibro`, `grama`), `passa` (bola que atravessa o bloco e quica), `bandeira`, `chapa` (viseira, boné e chapéu soltos), `cobre` (na cabeça do avatar; ator com `sch=1`), `sombra`, `exposto`, `setas`, `marcas` (protetor no rosto), `garrafa` (`agua` ou `iso`, nível em `n`), `coco`, `paoq` (pão de queijo), `gotinhas`, `bk` e `corre` (bolas `verm`, `lar`, `verde` e `am`), `bastao`, `bisnaga`, `sprei`, `creme`, `nevoa`, `escudo`, `halo`.
+- Quadros novos: `ficha` (etiqueta técnica), `relogio`, `troca` (troca de lado), `semana`.
+- `jan/guia.py`: `BV` = bola com vento (`sem(i)` devolve o caminho sem vento).
+- Crianças: `kt='mina'` ou `'mino'` com `esc=[escala, x, z]`. Bola do jogo com cor: `s.b=(B,None,dict(cor='#E8352B',s=2))`.
+- `tst.py`: teste rápido de objetos em cenas soltas.

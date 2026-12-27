@@ -20,3 +20,16 @@ def ypulo(H,t0,g=7.5):
             if u<T or i>20: return max(0.,np.sqrt(2*g*h)*u-.5*g*u*u)
             u-=T; i+=1
     return f
+
+class BV(Ball):
+    """bola com vento: aceleração horizontal w=(x,z) em cada trecho; sem(p0,p1) = caminho que ela faria sem vento"""
+    def __init__(s,sport,w): super().__init__(sport); s.w=V(w[0],0,w[1]); s.liga=0
+    def __call__(s,p):
+        E=s.E
+        if p<=E[0][0]: return E[0][1]
+        for i in range(len(E)-1):
+            if p<=E[i+1][0]: T=E[i+1][0]-E[i][0]; x=p-E[i][0]; return para(E[i][1],E[i+1][1],T,x,s.G[i+1])+(.5*s.w*x*(x-T) if i>=s.liga else 0)
+        return E[-1][1]
+    def sem(s,i,n=30):
+        """trecho i sem vento: mesma velocidade inicial"""
+        (p0,a),(p1,b)=s.E[i],s.E[i+1]; T=p1-p0; e=b-.5*s.w*T*T; return [np.round(para(a,e,T,T*j/(n-1),s.G[i+1]),3).tolist() for j in range(n)],e

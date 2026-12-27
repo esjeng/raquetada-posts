@@ -34,7 +34,7 @@ def frase(fr,nw_,v,K):
         E=ouvido(a,sr,fr); f=mt.f0(a,sr); C.append(dict(e=E[0],d=len(a)/sr,s=f[1],a=a,T=T))
     md=np.median([x["d"] for x in C]); ms=np.median([x["s"] for x in C]); C.sort(key=lambda x:(x["e"],abs(np.log(x["d"]/md))*6+max(0,ms-x["s"])*.25)); return C[0],sr
 # --- voz do "Cada quadra, um solado" ---
-EA={"smash":"isméchi","forehand":"fór réndi","forehands":"fór réndis","backhand":"béqui réndi","slice":"isláici","topspin":"tópispin","kick":"quíqui","lob":"lóbi","beach":"bítchi","tennis":"tênis","slam":"islémi","grand":"grénd","escova":"escóva","australian":"ostrêilian","open":"ôpen","qualifying":"cualifáin","melbourne":"mélborni","davis":"dêivis","duty":"dúri","t":"tê",
+EA={"smash":"isméchi","forehand":"fór réndi","forehands":"fór réndis","backhand":"béqui réndi","slice":"isláici","topspin":"tópispin","kick":"quíqui","lob":"lóbi","beach":"bítchi","tennis":"tênis","slam":"islémi","slams":"islémis","grip":"grípi","overgrip":"ôver grípi","spray":"isprêi","grand":"grénd","escova":"escóva","australian":"ostrêilian","open":"ôpen","qualifying":"cualifáin","melbourne":"mélborni","davis":"dêivis","duty":"dúri","t":"tê",
 "olho":"ôlho","aperto":"apêrto","controle":"contrôle","fecha":"fêcha","feche":"fêche","feltro":"fêutro","meta":"méta","metas":"métas","sol":"sóu","voltam":"vóutam","recue":"recúi","recuem":"recúem"}   # inglês em grafia brasileira; vogal e L que o espeak erra
 BW=re.compile(r"^(\W*)([\wÀ-ÿ-]+)(\W*)$"); _k=None
 def ga(l):
@@ -49,10 +49,13 @@ def ga(l):
         if m.group(1) is not None: f=m.group(2); G.append((m.group(1).split() if " " in m.group(1) else [m.group(1)]," ".join(som(x) for x in (m.group(1) if f[0]=="/" else f).split())+m.group(3))); G[-1][0][-1]+=m.group(3)
         else: G.append(([m.group(4)]," ".join(som(x) for x in m.group(4).replace("-"," ").split())))
     return G
+FONE={"ˌizlˈɛmis":"slˈɛms","ˌuˈimbledoŋ":"wˈimbledoŋ"}   # acerto direto no fonema, conferido por transcrição (Slams, Wimbledon)
 def kokoro(t):
     """áudio inteiro da fala e (início, fim) de cada palavra, pelas durações do próprio modelo"""
     global _k; sys.path.insert(0,"/home/claude/tts"); import voz as kv, onnxruntime as o
-    _k=_k or o.InferenceSession(kv.K+"model_dur.onnx"); p=kv.phon(t); I=[(c,kv.TOK[c]) for c in p if c in kv.TOK]; ids=[b for _,b in I]
+    _k=_k or o.InferenceSession(kv.K+"model_dur.onnx"); p=kv.phon(t)
+    for x,y in FONE.items(): p=p.replace(x,y)
+    I=[(c,kv.TOK[c]) for c in p if c in kv.TOK]; ids=[b for _,b in I]
     a,_,d=_k.run(None,{"tokens":np.array([[0]+ids+[0]],dtype=np.int64),"style":kv.V[kv.SID["alex"],len(ids)],"speed":np.array([1.0],dtype=np.float32)}); a=a.ravel(); c=np.concatenate([[0],np.cumsum(d.ravel())])*600/24000; W=[[]]
     for i,(ch,_) in enumerate(I):
         if ch==" ": W.append([])
