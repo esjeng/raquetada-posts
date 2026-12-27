@@ -3076,6 +3076,29 @@
    "imagem": "story.jpg"
   },
   {
+   "id": "2027-01-05-5b-ter-05-cada-raquete-um-jogador-tenis",
+   "quando": "2027-01-05T12:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Cada raquete, um jogador",
+   "sha": "22b6fc2291f4f99740c37b55fe9de44b8d6f4ba4",
+   "pasta": "semana-10/5b-ter-05-cada-raquete-um-jogador-tenis",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg",
+   "ia": true
+  },
+  {
+   "id": "2027-01-05-5b-ter-05-cada-raquete-um-jogador-tenis-story",
+   "quando": "2027-01-05T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Cada raquete, um jogador",
+   "sha": "22b6fc2291f4f99740c37b55fe9de44b8d6f4ba4",
+   "pasta": "semana-10/5b-ter-05-cada-raquete-um-jogador-tenis",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
    "id": "2027-01-05-5-ter-05-slice-de-backhand-tenis",
    "quando": "2027-01-05T18:00:00-03:00",
    "tipo": "reels",
@@ -3191,6 +3214,29 @@
    "imagem": "story.jpg"
   },
   {
+   "id": "2027-01-10-3b-dom-10-cada-vento-uma-jogada-bt",
+   "quando": "2027-01-10T12:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Cada vento, uma jogada",
+   "sha": "22b6fc2291f4f99740c37b55fe9de44b8d6f4ba4",
+   "pasta": "semana-11/3b-dom-10-cada-vento-uma-jogada-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg",
+   "ia": true
+  },
+  {
+   "id": "2027-01-10-3b-dom-10-cada-vento-uma-jogada-bt-story",
+   "quando": "2027-01-10T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Cada vento, uma jogada",
+   "sha": "22b6fc2291f4f99740c37b55fe9de44b8d6f4ba4",
+   "pasta": "semana-11/3b-dom-10-cada-vento-uma-jogada-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
    "id": "2027-01-10-3-dom-10-bloqueio-na-rede-bt",
    "quando": "2027-01-10T18:00:00-03:00",
    "tipo": "reels",
@@ -3257,6 +3303,29 @@
    "sha": "6a4b30e8ed716d0a43d59f846a777bfb7e8046f5",
    "pasta": "semana-11/5-ter-12-pe-na-linha-bt",
    "aprovado": true,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2027-01-13-6b-qua-13-cada-mao-um-grip-tenis",
+   "quando": "2027-01-13T12:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Cada mão, um grip",
+   "sha": "22b6fc2291f4f99740c37b55fe9de44b8d6f4ba4",
+   "pasta": "semana-11/6b-qua-13-cada-mao-um-grip-tenis",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg",
+   "ia": true
+  },
+  {
+   "id": "2027-01-13-6b-qua-13-cada-mao-um-grip-tenis-story",
+   "quando": "2027-01-13T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Cada mão, um grip",
+   "sha": "22b6fc2291f4f99740c37b55fe9de44b8d6f4ba4",
+   "pasta": "semana-11/6b-qua-13-cada-mao-um-grip-tenis",
+   "aprovado": false,
    "imagem": "story.jpg"
   },
   {
@@ -3329,6 +3398,29 @@
    "imagem": "story.jpg"
   },
   {
+   "id": "2027-01-16-2b-sab-16-cada-bone-uma-protecao-bt",
+   "quando": "2027-01-16T12:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Cada boné, uma proteção",
+   "sha": "22b6fc2291f4f99740c37b55fe9de44b8d6f4ba4",
+   "pasta": "semana-12/2b-sab-16-cada-bone-uma-protecao-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg",
+   "ia": true
+  },
+  {
+   "id": "2027-01-16-2b-sab-16-cada-bone-uma-protecao-bt-story",
+   "quando": "2027-01-16T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Cada boné, uma proteção",
+   "sha": "22b6fc2291f4f99740c37b55fe9de44b8d6f4ba4",
+   "pasta": "semana-12/2b-sab-16-cada-bone-uma-protecao-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
    "id": "2027-01-16-2-sab-16-arte-da-finta-bt",
    "quando": "2027-01-16T18:00:00-03:00",
    "tipo": "reels",
@@ -3395,6 +3487,29 @@
    "sha": "6a4b30e8ed716d0a43d59f846a777bfb7e8046f5",
    "pasta": "semana-12/4-seg-18-forca-vem-do-quadril-bt",
    "aprovado": true,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2027-01-19-5b-ter-19-cada-piso-um-grand-slam-tenis",
+   "quando": "2027-01-19T12:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Cada piso, um Grand Slam",
+   "sha": "22b6fc2291f4f99740c37b55fe9de44b8d6f4ba4",
+   "pasta": "semana-12/5b-ter-19-cada-piso-um-grand-slam-tenis",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg",
+   "ia": true
+  },
+  {
+   "id": "2027-01-19-5b-ter-19-cada-piso-um-grand-slam-tenis-story",
+   "quando": "2027-01-19T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Cada piso, um Grand Slam",
+   "sha": "22b6fc2291f4f99740c37b55fe9de44b8d6f4ba4",
+   "pasta": "semana-12/5b-ter-19-cada-piso-um-grand-slam-tenis",
+   "aprovado": false,
    "imagem": "story.jpg"
   },
   {
@@ -3467,6 +3582,29 @@
    "imagem": "story.jpg"
   },
   {
+   "id": "2027-01-22-1b-sex-22-cada-jogo-uma-bebida-bt",
+   "quando": "2027-01-22T12:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Cada jogo, uma bebida",
+   "sha": "22b6fc2291f4f99740c37b55fe9de44b8d6f4ba4",
+   "pasta": "semana-13/1b-sex-22-cada-jogo-uma-bebida-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg",
+   "ia": true
+  },
+  {
+   "id": "2027-01-22-1b-sex-22-cada-jogo-uma-bebida-bt-story",
+   "quando": "2027-01-22T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Cada jogo, uma bebida",
+   "sha": "22b6fc2291f4f99740c37b55fe9de44b8d6f4ba4",
+   "pasta": "semana-13/1b-sex-22-cada-jogo-uma-bebida-bt",
+   "aprovado": false,
+   "imagem": "story.jpg"
+  },
+  {
    "id": "2027-01-22-1-sex-22-mao-leve-bt",
    "quando": "2027-01-22T18:00:00-03:00",
    "tipo": "reels",
@@ -3533,6 +3671,29 @@
    "sha": "3108d91a9ef8c34e1c3f84fe459e9048bed18744",
    "pasta": "semana-13/3-dom-24-esquerda-uma-ou-duas-maos-bt",
    "aprovado": true,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2027-01-25-4b-seg-25-cada-idade-uma-bola-tenis",
+   "quando": "2027-01-25T12:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Cada idade, uma bola",
+   "sha": "22b6fc2291f4f99740c37b55fe9de44b8d6f4ba4",
+   "pasta": "semana-13/4b-seg-25-cada-idade-uma-bola-tenis",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg",
+   "ia": true
+  },
+  {
+   "id": "2027-01-25-4b-seg-25-cada-idade-uma-bola-tenis-story",
+   "quando": "2027-01-25T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Cada idade, uma bola",
+   "sha": "22b6fc2291f4f99740c37b55fe9de44b8d6f4ba4",
+   "pasta": "semana-13/4b-seg-25-cada-idade-uma-bola-tenis",
+   "aprovado": false,
    "imagem": "story.jpg"
   },
   {
@@ -3648,6 +3809,29 @@
    "sha": "87cb370e68361ee13bc6000bdb074f24a155c1db",
    "pasta": "semana-14/1-sex-29-ponto-importante-tenis",
    "aprovado": true,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2027-01-30-2b-sab-30-cada-protetor-um-lugar-bt",
+   "quando": "2027-01-30T12:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Cada protetor, um lugar",
+   "sha": "22b6fc2291f4f99740c37b55fe9de44b8d6f4ba4",
+   "pasta": "semana-14/2b-sab-30-cada-protetor-um-lugar-bt",
+   "aprovado": false,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg",
+   "ia": true
+  },
+  {
+   "id": "2027-01-30-2b-sab-30-cada-protetor-um-lugar-bt-story",
+   "quando": "2027-01-30T12:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Cada protetor, um lugar",
+   "sha": "22b6fc2291f4f99740c37b55fe9de44b8d6f4ba4",
+   "pasta": "semana-14/2b-sab-30-cada-protetor-um-lugar-bt",
+   "aprovado": false,
    "imagem": "story.jpg"
   },
   {
