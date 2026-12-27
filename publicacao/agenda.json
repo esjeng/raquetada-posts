@@ -2846,31 +2846,8 @@
    "imagem": "story.jpg"
   },
   {
-   "id": "2026-12-29-1c-ter-29-cada-nivel-uma-raquete-bt",
-   "quando": "2026-12-29T12:00:00-03:00",
-   "tipo": "reels",
-   "descricao": "Cada nível, uma raquete",
-   "sha": "7b24499418bb886437bddaeccd60d7a4be62c388",
-   "pasta": "semana-9/1c-ter-29-cada-nivel-uma-raquete-bt",
-   "aprovado": true,
-   "legenda": "caption.txt",
-   "video": "reel.mp4",
-   "capa": "capa-reel.jpg",
-   "ia": true
-  },
-  {
-   "id": "2026-12-29-1c-ter-29-cada-nivel-uma-raquete-bt-story",
-   "quando": "2026-12-29T12:00:00-03:00",
-   "tipo": "story",
-   "descricao": "Story: Cada nível, uma raquete",
-   "sha": "7b24499418bb886437bddaeccd60d7a4be62c388",
-   "pasta": "semana-9/1c-ter-29-cada-nivel-uma-raquete-bt",
-   "aprovado": true,
-   "imagem": "story.jpg"
-  },
-  {
    "id": "2026-12-29-1b-ter-29-smash-ou-lob-bt",
-   "quando": "2026-12-29T18:00:00-03:00",
+   "quando": "2026-12-29T12:00:00-03:00",
    "tipo": "reels",
    "descricao": "Smash ou lob?",
    "sha": "7b24499418bb886437bddaeccd60d7a4be62c388",
@@ -2883,7 +2860,7 @@
   },
   {
    "id": "2026-12-29-1b-ter-29-smash-ou-lob-bt-story",
-   "quando": "2026-12-29T18:00:00-03:00",
+   "quando": "2026-12-29T12:00:00-03:00",
    "tipo": "story",
    "descricao": "Story: Smash ou lob?",
    "sha": "7b24499418bb886437bddaeccd60d7a4be62c388",
@@ -2892,12 +2869,12 @@
    "imagem": "story.jpg"
   },
   {
-   "id": "2026-12-30-2c-qua-30-cada-tensao-um-efeito-tenis",
-   "quando": "2026-12-30T12:00:00-03:00",
+   "id": "2026-12-29-1c-ter-29-cada-nivel-uma-raquete-bt",
+   "quando": "2026-12-29T18:00:00-03:00",
    "tipo": "reels",
-   "descricao": "Cada tensão, um efeito",
+   "descricao": "Cada nível, uma raquete",
    "sha": "7b24499418bb886437bddaeccd60d7a4be62c388",
-   "pasta": "semana-9/2c-qua-30-cada-tensao-um-efeito-tenis",
+   "pasta": "semana-9/1c-ter-29-cada-nivel-uma-raquete-bt",
    "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
@@ -2905,18 +2882,18 @@
    "ia": true
   },
   {
-   "id": "2026-12-30-2c-qua-30-cada-tensao-um-efeito-tenis-story",
-   "quando": "2026-12-30T12:00:00-03:00",
+   "id": "2026-12-29-1c-ter-29-cada-nivel-uma-raquete-bt-story",
+   "quando": "2026-12-29T18:00:00-03:00",
    "tipo": "story",
-   "descricao": "Story: Cada tensão, um efeito",
+   "descricao": "Story: Cada nível, uma raquete",
    "sha": "7b24499418bb886437bddaeccd60d7a4be62c388",
-   "pasta": "semana-9/2c-qua-30-cada-tensao-um-efeito-tenis",
+   "pasta": "semana-9/1c-ter-29-cada-nivel-uma-raquete-bt",
    "aprovado": true,
    "imagem": "story.jpg"
   },
   {
    "id": "2026-12-30-2b-qua-30-retrospectiva-2026-tenis",
-   "quando": "2026-12-30T18:00:00-03:00",
+   "quando": "2026-12-30T12:00:00-03:00",
    "tipo": "reels",
    "descricao": "Retrospectiva 2026",
    "sha": "7b24499418bb886437bddaeccd60d7a4be62c388",
@@ -2929,11 +2906,34 @@
   },
   {
    "id": "2026-12-30-2b-qua-30-retrospectiva-2026-tenis-story",
-   "quando": "2026-12-30T18:00:00-03:00",
+   "quando": "2026-12-30T12:00:00-03:00",
    "tipo": "story",
    "descricao": "Story: Retrospectiva 2026",
    "sha": "7b24499418bb886437bddaeccd60d7a4be62c388",
    "pasta": "semana-9/2b-qua-30-retrospectiva-2026-tenis",
+   "aprovado": true,
+   "imagem": "story.jpg"
+  },
+  {
+   "id": "2026-12-30-2c-qua-30-cada-tensao-um-efeito-tenis",
+   "quando": "2026-12-30T18:00:00-03:00",
+   "tipo": "reels",
+   "descricao": "Cada tensão, um efeito",
+   "sha": "7b24499418bb886437bddaeccd60d7a4be62c388",
+   "pasta": "semana-9/2c-qua-30-cada-tensao-um-efeito-tenis",
+   "aprovado": true,
+   "legenda": "caption.txt",
+   "video": "reel.mp4",
+   "capa": "capa-reel.jpg",
+   "ia": true
+  },
+  {
+   "id": "2026-12-30-2c-qua-30-cada-tensao-um-efeito-tenis-story",
+   "quando": "2026-12-30T18:00:00-03:00",
+   "tipo": "story",
+   "descricao": "Story: Cada tensão, um efeito",
+   "sha": "7b24499418bb886437bddaeccd60d7a4be62c388",
+   "pasta": "semana-9/2c-qua-30-cada-tensao-um-efeito-tenis",
    "aprovado": true,
    "imagem": "story.jpg"
   },
