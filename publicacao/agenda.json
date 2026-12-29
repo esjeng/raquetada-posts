@@ -3059,7 +3059,7 @@
    "descricao": "Cada descuido, um estrago",
    "sha": "941e5f26a974249662136ff179fbdb106999e4fa",
    "pasta": "semana-10/4b-seg-04-cada-descuido-um-estrago-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg",
@@ -3072,7 +3072,7 @@
    "descricao": "Story: Cada descuido, um estrago",
    "sha": "941e5f26a974249662136ff179fbdb106999e4fa",
    "pasta": "semana-10/4b-seg-04-cada-descuido-um-estrago-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -3174,7 +3174,7 @@
    "descricao": "Cada peça, um prazo",
    "sha": "941e5f26a974249662136ff179fbdb106999e4fa",
    "pasta": "semana-10/7b-qui-07-cada-peca-um-prazo-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg",
@@ -3187,7 +3187,7 @@
    "descricao": "Story: Cada peça, um prazo",
    "sha": "941e5f26a974249662136ff179fbdb106999e4fa",
    "pasta": "semana-10/7b-qui-07-cada-peca-um-prazo-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -3220,7 +3220,7 @@
    "descricao": "Cada categoria, um nível",
    "sha": "941e5f26a974249662136ff179fbdb106999e4fa",
    "pasta": "semana-11/1b-sex-08-cada-categoria-um-nivel-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg",
@@ -3233,7 +3233,7 @@
    "descricao": "Story: Cada categoria, um nível",
    "sha": "941e5f26a974249662136ff179fbdb106999e4fa",
    "pasta": "semana-11/1b-sex-08-cada-categoria-um-nivel-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -3335,7 +3335,7 @@
    "descricao": "Cada raqueteira, uma rotina",
    "sha": "941e5f26a974249662136ff179fbdb106999e4fa",
    "pasta": "semana-11/4b-seg-11-cada-raqueteira-uma-rotina-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg",
@@ -3348,7 +3348,7 @@
    "descricao": "Story: Cada raqueteira, uma rotina",
    "sha": "941e5f26a974249662136ff179fbdb106999e4fa",
    "pasta": "semana-11/4b-seg-11-cada-raqueteira-uma-rotina-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -3450,7 +3450,7 @@
    "descricao": "Cada hora, um lanche",
    "sha": "cd57f9095a2bbe8b754bc9be301cd8c9a9861780",
    "pasta": "semana-11/7b-qui-14-cada-hora-um-lanche-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg",
@@ -3463,7 +3463,7 @@
    "descricao": "Story: Cada hora, um lanche",
    "sha": "cd57f9095a2bbe8b754bc9be301cd8c9a9861780",
    "pasta": "semana-11/7b-qui-14-cada-hora-um-lanche-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -3565,7 +3565,7 @@
    "descricao": "Cada mistura, um jogo",
    "sha": "00632eff23587ba2ae1341b5fff1a7706de40bbc",
    "pasta": "semana-12/3b-dom-17-cada-mistura-um-jogo-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg",
@@ -3578,7 +3578,7 @@
    "descricao": "Story: Cada mistura, um jogo",
    "sha": "00632eff23587ba2ae1341b5fff1a7706de40bbc",
    "pasta": "semana-12/3b-dom-17-cada-mistura-um-jogo-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -3680,7 +3680,7 @@
    "descricao": "Cada equilíbrio, um jogo",
    "sha": "cd57f9095a2bbe8b754bc9be301cd8c9a9861780",
    "pasta": "semana-12/6b-qua-20-cada-equilibrio-um-jogo-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg",
@@ -3693,7 +3693,7 @@
    "descricao": "Story: Cada equilíbrio, um jogo",
    "sha": "cd57f9095a2bbe8b754bc9be301cd8c9a9861780",
    "pasta": "semana-12/6b-qua-20-cada-equilibrio-um-jogo-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -3726,7 +3726,7 @@
    "descricao": "Cada cabeça, uma raquete",
    "sha": "072d529947b0f9081d525a3bf5135135379688ea",
    "pasta": "semana-12/7b-qui-21-cada-cabeca-uma-raquete-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg",
@@ -3739,7 +3739,7 @@
    "descricao": "Story: Cada cabeça, uma raquete",
    "sha": "072d529947b0f9081d525a3bf5135135379688ea",
    "pasta": "semana-12/7b-qui-21-cada-cabeca-uma-raquete-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -3933,7 +3933,7 @@
    "descricao": "Cada antivibrador, uma sensação",
    "sha": "072d529947b0f9081d525a3bf5135135379688ea",
    "pasta": "semana-13/6b-qua-27-cada-antivibrador-uma-sensacao-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg",
@@ -3946,7 +3946,7 @@
    "descricao": "Story: Cada antivibrador, uma sensação",
    "sha": "072d529947b0f9081d525a3bf5135135379688ea",
    "pasta": "semana-13/6b-qua-27-cada-antivibrador-uma-sensacao-tenis",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
@@ -3979,7 +3979,7 @@
    "descricao": "Cada parceiro, um estilo",
    "sha": "00632eff23587ba2ae1341b5fff1a7706de40bbc",
    "pasta": "semana-13/7b-qui-28-cada-parceiro-um-estilo-bt",
-   "aprovado": false,
+   "aprovado": true,
    "legenda": "caption.txt",
    "video": "reel.mp4",
    "capa": "capa-reel.jpg",
@@ -3992,7 +3992,7 @@
    "descricao": "Story: Cada parceiro, um estilo",
    "sha": "00632eff23587ba2ae1341b5fff1a7706de40bbc",
    "pasta": "semana-13/7b-qui-28-cada-parceiro-um-estilo-bt",
-   "aprovado": false,
+   "aprovado": true,
    "imagem": "story.jpg"
   },
   {
