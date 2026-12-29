@@ -56,3 +56,10 @@ Mesmo formato dos guias de dezembro, às 12h, em 8 dias (5, 10, 13, 16, 19, 22, 
 - `jan/guia.py`: `BV` = bola com vento (`sem(i)` devolve o caminho sem vento).
 - Crianças: `kt='mina'` ou `'mino'` com `esc=[escala, x, z]`. Bola do jogo com cor: `s.b=(B,None,dict(cor='#E8352B',s=2))`.
 - `tst.py`: teste rápido de objetos em cenas soltas.
+
+## Guias de janeiro, segunda leva (30x e 40x, 29/12)
+- `3dd` = guia novo às 12h do dia dd (304, 307, 308, 311, 314, 317, 320, 321, 327, 328). `4dd` = versão em formato de guia de um reel que já estava programado, na mesma data e hora (402, 415, 419 às 12h, 423, 424, 426, 429). Os dois usam `posts.py` (`GJ` e `GA`).
+- `publica_jan.py`: `midia n ...`, `agenda n ...` e `aprova n ...` para 3dd; `troca n ...` para 4dd, só depois do "aprovado" (tira a versão antiga daquele horário e põe a nova já aprovada).
+- `jan/guia3.js`, objetos: `carro`, `pad` (raquete de areia grande: `mole`, `areia` com pano, `lasca`, `fita`, `capa`, `eixo` = ponto de apoio), `lata`, `tenisq` (`pisa`, `sola`), `degraus`, `raqueteira` (3, 6 ou 12; `term`), `entra`, `comida` (`prato`, `banana`, `paoovo`), `cloche`, `trama` (cordas em duas cores: `cv`, `ch`, `tv`, `th`), `corz` (corda que vibra: `none`, `botao`, `longo`), `rqh` (tamanho da cabeça `h`, ponto doce `doce`), `dedo`, `canhao`, `muro`. O `id` guarda o objeto pronto: para mudar o que ele tem (fita, por exemplo), use outro `id`.
+- Quadros novos: `versus`, `fala`, `rank`, `onoma`, `notas`; a `tabela` aceita `cta` no lugar de "Salve este guia". `chip` não sobe acima de y=240.
+- `asrv.py n ...` transcreve cada fala gravada; `folha.py saida.jpg colunas n ...` monta a folha de capas com data e hora; `resumo2.py saida.pdf n ...` monta o PDF com capa, story e legenda.
