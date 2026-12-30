@@ -22,11 +22,11 @@ def build(n,only=None):
         L=X.D(i); S=m.scene(X,i,L); S=S if isinstance(S,list) else [S]; tot=sum(s.dur for s in S); assert abs(tot-L)<.02,(i,tot,L); vo.append((t+X.lead,X.v[i]["f"])); caps+=capsof(X.v[i],t+X.lead)
         if i and getattr(m,'WIPE',lambda i:True)(i): wip.append(round(t,3))
         sc+=S; t+=L
-    cta=say(CTA); D=.35+cta["dur"]+1.55; e=endscene(X.sport,D,var=n); wip.append(round(t,3)); w=[a for a,b,c in cta["words"]]; e.k["end"]=dict(lines=m.END,cta=[.35+w[0],.35+w[1],.35+w[3]]); vo.append((t+.35,cta["f"])); caps+=capsof(cta,t+.35); [e.snd('pop',.35+w[q],.8) for q in(0,1,3)]; sc.append(e)
+    cta=say(CTA); D=.35+cta["dur"]+1.55; e=endscene(X.sport,D,var=getattr(m,'BASE',n)); wip.append(round(t,3)); w=[a for a,b,c in cta["words"]]; e.k["end"]=dict(lines=m.END,cta=[.35+w[0],.35+w[1],.35+w[3]]); vo.append((t+.35,cta["f"])); caps+=capsof(cta,t+.35); [e.snd('pop',.35+w[q],.8) for q in(0,1,3)]; sc.append(e)
     if getattr(m,'NATAL',0):
         for q in sc: q.k['natal']=1
     if getattr(m,'FIM_K',0): e.k.update(m.FIM_K)
-    d=f"/home/claude/jan/r/{n:02d}{SUF}"; T=pack(sc,d,dict(sport='tenis' if X.sport=='ten' else 'bt',caps=caps,wipes=wip,n=n)); t=0.
+    d=f"/home/claude/jan/r/{n:02d}{SUF}"; T=pack(sc,d,dict(sport='tenis' if X.sport=='ten' else 'bt',caps=caps,wipes=wip,n=getattr(m,'BASE',n))); t=0.
     for s in sc:
         for k,q,g in s.sfx: ev.append((k,t+q,g))
         for o in s.ov:
@@ -34,10 +34,10 @@ def build(n,only=None):
             if o['k']=='mark': ev.append(('right' if o.get('ok') else 'wrong',t+o['t0'],1.))
             if o['k']=='list': ev+=[('pop',t+x[1],.75) for x in o['it']]
         t+=s.dur
-    json.dump(dict(total=T,sport=X.sport,vo=vo,ev=ev,wip=wip,starts=[round(q,2) for q in np.cumsum([0]+[s.dur for s in sc])]),open(d+"/mix.json","w")); return d,T,sc
+    json.dump(dict(total=T,seed=getattr(m,'BASE',n),sport=X.sport,vo=vo,ev=ev,wip=wip,starts=[round(q,2) for q in np.cumsum([0]+[s.dur for s in sc])]),open(d+"/mix.json","w")); return d,T,sc
 def sheet(d,T,ts,o,cols=6): subprocess.run(["node","load.js","film.js","p",d,"/tmp/f_%s.raw"%os.path.basename(d),*map(str,ts)],check=True); subprocess.run(["python3","sh.py","/tmp/f_%s.raw"%os.path.basename(d),"1080","1920",str(cols),SC_,o],check=True)
 def render(n,fps=60):
-    d=f"/home/claude/jan/r/{n:02d}{SUF}"; J=json.load(open(d+"/mix.json")); os.makedirs(OUT,exist_ok=True); wav=d+"/a.wav"; mix.track(wav,J["total"],J["sport"],n,J["vo"],J["ev"],J["wip"]); subprocess.run(["node","load.js","film.js","r",d,f"{OUT}/{n:02d}{SUF}.mp4",str(fps),wav],check=True)
+    d=f"/home/claude/jan/r/{n:02d}{SUF}"; J=json.load(open(d+"/mix.json")); os.makedirs(OUT,exist_ok=True); wav=d+"/a.wav"; mix.track(wav,J["total"],J["sport"],J.get("seed",n),J["vo"],J["ev"],J["wip"]); subprocess.run(["node","load.js","film.js","r",d,f"{OUT}/{n:02d}{SUF}.mp4",str(fps),wav],check=True)
 if __name__=="__main__":
     n=int(sys.argv[1]); md=sys.argv[2] if len(sys.argv)>2 else 'f'; t0=time.time()
     if md!='R': d,T,sc=build(n); print("total",round(T,2),"cenas",[round(s.dur,2) for s in sc],"montagem",round(time.time()-t0,1),"s")

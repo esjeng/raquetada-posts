@@ -63,3 +63,11 @@ Mesmo formato dos guias de dezembro, às 12h, em 8 dias (5, 10, 13, 16, 19, 22, 
 - `jan/guia3.js`, objetos: `carro`, `pad` (raquete de areia grande: `mole`, `areia` com pano, `lasca`, `fita`, `capa`, `eixo` = ponto de apoio), `lata`, `tenisq` (`pisa`, `sola`), `degraus`, `raqueteira` (3, 6 ou 12; `term`), `entra`, `comida` (`prato`, `banana`, `paoovo`), `cloche`, `trama` (cordas em duas cores: `cv`, `ch`, `tv`, `th`), `corz` (corda que vibra: `none`, `botao`, `longo`), `rqh` (tamanho da cabeça `h`, ponto doce `doce`), `dedo`, `canhao`, `muro`. O `id` guarda o objeto pronto: para mudar o que ele tem (fita, por exemplo), use outro `id`.
 - Quadros novos: `versus`, `fala`, `rank`, `onoma`, `notas`; a `tabela` aceita `cta` no lugar de "Salve este guia". `chip` não sobe acima de y=240.
 - `asrv.py n ...` transcreve cada fala gravada; `folha.py saida.jpg colunas n ...` monta a folha de capas com data e hora; `resumo2.py saida.pdf n ...` monta o PDF com capa, story e legenda.
+
+## "Comente aqui" (30/12)
+Os 25 guias e 4 reels das 18h ganharam um final que pede comentário; os 51 reels de 31/12 a 31/01 abrem a legenda com a pergunta. Mesma pasta, data, hora, capa e story; na agenda só mudou o `sha`. Versão anterior: agenda do commit 366e189.
+- `7dd` = guia do dia dd de janeiro, `831` e `832` = 31/12 às 12h e às 18h, `901`, `917` e `931` = reels das 18h. `ORIG` e `PEDE` ficam no fim de `jan/roteiro.py`; cada `reels/r7dd.py` só chama `versao(original, pergunta, resposta de exemplo)` de `jan/pede.py`.
+- `jan/emenda.py n p t...` mostra a prévia da última cena; `n r` aproveita os quadros aprovados até a última pergunta e renderiza só o fim (cerca de 2 min por reel). `fe.sh n...` faz a fila, `confpede.py n...` confere e `compila.py saida.mp4` junta os finais em um vídeo para aprovação.
+- `jan/legendas_pede.py` reescreve as legendas (a pergunta tem que se entender sozinha) e `jan/publica_pede.py tudo` troca vídeos e legendas depois do "aprovado".
+- Regra do texto: pergunta aberta sobre o caso de quem assiste. Não pedir palavra, número ou emoji específico, nem para marcar alguém (o Instagram pode deixar de recomendar).
+- No cartão `comenta` (`guia3.js`), o começo da digitação é `td`; `t1` é reservado para a saída do quadro.

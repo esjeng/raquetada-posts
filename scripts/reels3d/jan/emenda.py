@@ -1,0 +1,9 @@
+# troca só o fim de um reel já aprovado: python3 emenda.py N p t1 t2.. (prévia da última cena, tempo contado do início dela) | N r (vídeo final)
+# aproveita os quadros das cenas 0 a 4 do vídeo original e renderiza da última pergunta até o encerramento
+import sys,os,json,subprocess,time; from reel import build,sheet,OUT; import mix; from roteiro import ORIG
+n=int(sys.argv[1]); o=ORIG[n]; t0=time.time(); d,T,sc=build(n); J=json.load(open(d+"/mix.json")); A=json.load(open(f"/home/claude/jan/r/{o:02d}/mix.json")); c=J["wip"][-2]; assert abs(A["wip"][-2]-c)<.002 and A["wip"][:-1]==J["wip"][:-1],(A["wip"],J["wip"])
+f5=int(round(c*60)); N=int(round(J["total"]*60)); print("total",round(T,2),"antes",A["total"],"corte em",c,"quadros novos",N-f5)
+if sys.argv[2]=='p': sheet(d,T,[round(c+float(x),2) for x in sys.argv[3:]],os.environ.get("O",f"/home/claude/jan/s{n}.png"),int(os.environ.get("CO","8")))
+else:
+    wav=d+"/a.wav"; mix.track(wav,J["total"],J["sport"],J.get("seed",n),J["vo"],J["ev"],J["wip"]); m=(f5+N)//2; P=[subprocess.Popen(["node","load.js","film.js","r",d,f"{d}/p{k}.mp4","60","-",str(a),str(b)],stdout=open(f"{d}/p{k}.log","w")) for k,(a,b) in enumerate(((f5,m),(m,N)))]; assert not any(p.wait() for p in P)
+    subprocess.run(["ffmpeg","-v","error","-y","-i",f"{OUT}/{o:02d}.mp4","-i",d+"/p0.mp4","-i",d+"/p1.mp4","-i",wav,"-filter_complex",f"[0:v]trim=end_frame={f5},setpts=PTS-STARTPTS[a];[1:v]setpts=PTS-STARTPTS[b];[2:v]setpts=PTS-STARTPTS[c];[a][b][c]concat=n=3:v=1[v];[3:a]volume=3dB,alimiter=limit=0.82:attack=3:release=70:level=disabled[s]","-map","[v]","-map","[s]","-r","60","-c:v","libx264","-preset","veryfast","-crf","17","-maxrate","12M","-bufsize","18M","-pix_fmt","yuv420p","-colorspace","bt709","-color_primaries","bt709","-color_trc","bt709","-color_range","tv","-c:a","aac","-b:a","160k","-shortest","-movflags","+faststart",f"{OUT}/{n}.mp4"],check=True); print("pronto",round(time.time()-t0),"s")

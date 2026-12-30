@@ -1,0 +1,7 @@
+# confere as emendas: python3 confpede.py n ...  (quadros do começo iguais ao original, fim novo, duração, volume)
+import sys,json,subprocess,numpy as np; sys.path.insert(0,"/home/claude/jan"); from roteiro import ORIG
+def fr(f,t): return np.frombuffer(subprocess.run(["ffmpeg","-v","error","-ss",f"{t:.3f}","-i",f,"-frames:v","1","-vf","scale=270:480","-f","rawvideo","-pix_fmt","gray","-"],capture_output=True).stdout,np.uint8).astype(int)
+for n in map(int,sys.argv[1:]):
+    o=ORIG[n]; J=json.load(open(f"/home/claude/jan/r/{n}/mix.json")); c=J["wip"][-2]; a=f"/home/claude/jan/out/{o:02d}.mp4"; b=f"/home/claude/jan/out/{n}.mp4"; D=[float(np.abs(fr(a,t)-fr(b,t)).mean()) for t in np.linspace(.5,c-.05,7)]
+    p=subprocess.run(["ffprobe","-v","error","-select_streams","v:0","-show_entries","stream=width,height,avg_frame_rate,nb_frames","-show_entries","format=duration,size","-of","csv=p=0",b],capture_output=True,text=True).stdout.split(); v=subprocess.run(["ffmpeg","-hide_banner","-nostats","-i",b,"-af","ebur128=peak=true","-vn","-f","null","-"],capture_output=True,text=True).stderr; I=[l.split()[1] for l in v.split("\n") if l.strip().startswith("I:")][-1]; P=[l.split()[1] for l in v.split("\n") if l.strip().startswith("Peak:")][-1]
+    ok=max(D)<1.5 and p[0].startswith("1080,1920,60/1") and abs(float(p[1].split(",")[0])-J["total"])<.08 and -17<float(I)<-13.5; print(n,"ok" if ok else "VER","dif máx %.2f"%max(D),p,I,"LUFS",P,"dB")
